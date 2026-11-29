@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-29T08:44:15.671826+00:00",
+  "updated": "2026-11-29T17:48:23.019218+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "description": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-      "pubDate": "Sun, 29 Nov 2026 07:19:21 GMT"
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "pubDate": "Sun, 29 Nov 2026 14:47:03 GMT"
     },
     {
       "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
@@ -16,22 +16,40 @@
       "pubDate": "Sat, 28 Nov 2026 23:14:55 GMT"
     },
     {
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "description": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-      "pubDate": "Sun, 29 Nov 2026 08:04:28 GMT"
-    },
-    {
       "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
       "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
       "description": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
       "pubDate": "Sun, 29 Nov 2026 02:17:31 GMT"
     },
     {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "description": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "pubDate": "Sun, 29 Nov 2026 02:28:05 GMT"
+      "title": "Switzerland votes to ease strict arms export rules",
+      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "description": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "pubDate": "Sun, 29 Nov 2026 14:09:46 GMT"
+    },
+    {
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "description": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "pubDate": "Sun, 29 Nov 2026 17:36:28 GMT"
+    },
+    {
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "description": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "pubDate": "Sun, 29 Nov 2026 10:50:34 GMT"
+    },
+    {
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "description": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+      "pubDate": "Sun, 29 Nov 2026 02:00:28 GMT"
+    },
+    {
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+      "description": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "pubDate": "Sun, 29 Nov 2026 05:44:25 GMT"
     },
     {
       "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
@@ -44,6 +62,12 @@
       "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
       "description": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
       "pubDate": "Sat, 28 Nov 2026 19:54:16 GMT"
+    },
+    {
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "description": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "pubDate": "Sun, 29 Nov 2026 02:28:05 GMT"
     },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -82,6 +106,12 @@
       "pubDate": "Sat, 28 Nov 2026 07:31:14 GMT"
     },
     {
+      "title": "Why Spain's election is so important",
+      "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "description": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "pubDate": "Sun, 29 Nov 2026 08:41:47 GMT"
+    },
+    {
       "title": "Watch: Flight aborts landing at LAX due to earthquake",
       "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
       "description": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
@@ -94,22 +124,16 @@
       "pubDate": "Fri, 27 Nov 2026 16:46:47 GMT"
     },
     {
-      "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-      "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-      "description": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
-      "pubDate": "Fri, 27 Nov 2026 06:09:31 GMT"
+      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+      "description": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+      "pubDate": "Sun, 29 Nov 2026 00:58:01 GMT"
     },
     {
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "description": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-      "pubDate": "Fri, 27 Nov 2026 18:42:50 GMT"
-    },
-    {
-      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-      "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-      "description": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
-      "pubDate": "Fri, 27 Nov 2026 23:02:35 GMT"
+      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+      "description": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
+      "pubDate": "Sun, 29 Nov 2026 00:01:11 GMT"
     },
     {
       "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
