@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:48:23.019218+00:00",
+  "updated": "2026-11-30T00:10:44.232684+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
@@ -32,6 +32,18 @@
       "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
       "description": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
       "pubDate": "Sun, 29 Nov 2026 17:36:28 GMT"
+    },
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "description": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "pubDate": "Sun, 29 Nov 2026 21:00:57 GMT"
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "description": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "pubDate": "Sun, 29 Nov 2026 21:25:49 GMT"
     },
     {
       "title": "The Beach Boys co-founder Mike Love dies aged 85",
@@ -108,7 +120,7 @@
     {
       "title": "Why Spain's election is so important",
       "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "description": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "description": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
       "pubDate": "Sun, 29 Nov 2026 08:41:47 GMT"
     },
     {
