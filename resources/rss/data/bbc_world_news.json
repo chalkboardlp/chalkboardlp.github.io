@@ -1,37 +1,37 @@
 {
-  "updated": "2026-11-30T21:28:39.103330+00:00",
+  "updated": "2026-12-01T10:53:41.694900+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "description": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-      "pubDate": "Mon, 30 Nov 2026 15:46:43 GMT"
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "pubDate": "Tue, 01 Dec 2026 02:05:08 GMT"
     },
     {
-      "title": "What Spain's election means for Europe",
-      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "description": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "pubDate": "Mon, 30 Nov 2026 19:23:04 GMT"
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "description": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "pubDate": "Tue, 01 Dec 2026 07:59:30 GMT"
     },
     {
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "description": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "pubDate": "Mon, 30 Nov 2026 18:41:40 GMT"
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "description": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+      "pubDate": "Tue, 01 Dec 2026 09:58:55 GMT"
     },
     {
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-      "description": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-      "pubDate": "Mon, 30 Nov 2026 19:37:09 GMT"
+      "title": "Anthropic says it has found potential flaws in encryption technology",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "pubDate": "Tue, 01 Dec 2026 08:40:34 GMT"
     },
     {
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "description": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-      "pubDate": "Mon, 30 Nov 2026 15:42:06 GMT"
+      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+      "description": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
+      "pubDate": "Tue, 01 Dec 2026 07:33:52 GMT"
     },
     {
       "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
@@ -40,70 +40,52 @@
       "pubDate": "Mon, 30 Nov 2026 20:25:07 GMT"
     },
     {
-      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "description": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-      "pubDate": "Mon, 30 Nov 2026 12:15:33 GMT"
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "pubDate": "Mon, 30 Nov 2026 22:03:24 GMT"
     },
     {
-      "title": "Modi revives bill to dramatically redraw India's political map",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-      "description": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
-      "pubDate": "Mon, 30 Nov 2026 10:07:27 GMT"
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "description": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "pubDate": "Mon, 30 Nov 2026 18:41:40 GMT"
     },
     {
-      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-      "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-      "description": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
-      "pubDate": "Mon, 30 Nov 2026 10:37:42 GMT"
+      "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
+      "link": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+      "description": "The 75-year-old, who managed the band for 35 years, died in London on Monday.",
+      "pubDate": "Tue, 01 Dec 2026 10:31:00 GMT"
     },
     {
-      "title": "Kim Jong Un to visit China, says state media",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "description": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-      "pubDate": "Mon, 30 Nov 2026 09:53:36 GMT"
+      "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+      "description": "Eight people have been arrested across three Australian states for helping fugitive murderer Dezi Freeman.",
+      "pubDate": "Tue, 01 Dec 2026 06:41:45 GMT"
     },
     {
-      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-      "description": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-      "pubDate": "Mon, 30 Nov 2026 06:29:34 GMT"
+      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+      "description": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
+      "pubDate": "Tue, 01 Dec 2026 00:57:54 GMT"
     },
     {
-      "title": "Russian tourist killed in South Africa hippo attack",
-      "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-      "description": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-      "pubDate": "Mon, 30 Nov 2026 12:09:09 GMT"
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "description": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "pubDate": "Mon, 30 Nov 2026 19:37:09 GMT"
     },
     {
-      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-      "link": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-      "description": "The move follows days of disruption to digital payments through banks and payment platforms.",
-      "pubDate": "Mon, 30 Nov 2026 12:45:13 GMT"
+      "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+      "link": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+      "description": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
+      "pubDate": "Mon, 30 Nov 2026 20:30:14 GMT"
     },
     {
-      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
-      "description": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
-      "pubDate": "Mon, 30 Nov 2026 14:28:39 GMT"
-    },
-    {
-      "title": "Musetti leads Italy to fourth straight Davis Cup",
-      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
-      "description": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
-      "pubDate": "Sun, 29 Nov 2026 23:53:23 GMT"
-    },
-    {
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "description": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-      "pubDate": "Sun, 29 Nov 2026 17:36:28 GMT"
-    },
-    {
-      "title": "Brazil legend Neymar passes 500 career goals",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
-      "description": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
-      "pubDate": "Mon, 30 Nov 2026 08:07:46 GMT"
+      "title": "Who are Spain's People's Party and what do they stand for?",
+      "link": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+      "description": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
+      "pubDate": "Mon, 30 Nov 2026 17:08:12 GMT"
     },
     {
       "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
@@ -118,64 +100,40 @@
       "pubDate": "Mon, 30 Nov 2026 06:03:19 GMT"
     },
     {
-      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
-      "pubDate": "Mon, 30 Nov 2026 02:00:50 GMT"
-    },
-    {
       "title": "Watch: Flight aborts landing at LAX due to earthquake",
       "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
       "description": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
       "pubDate": "Sun, 29 Nov 2026 00:15:37 GMT"
     },
     {
-      "title": "Why Spain's election is so important",
-      "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "description": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-      "pubDate": "Sun, 29 Nov 2026 08:41:47 GMT"
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "description": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "pubDate": "Tue, 01 Dec 2026 06:12:20 GMT"
+    },
+    {
+      "title": "What Spain's election means for Europe",
+      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "description": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "pubDate": "Mon, 30 Nov 2026 19:23:04 GMT"
+    },
+    {
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "pubDate": "Tue, 01 Dec 2026 10:22:28 GMT"
+    },
+    {
+      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+      "link": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+      "description": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+      "pubDate": "Tue, 01 Dec 2026 00:40:19 GMT"
     },
     {
       "title": "Spain's likely new leader looks to his right as coalition looms",
       "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
       "description": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
       "pubDate": "Mon, 30 Nov 2026 15:36:37 GMT"
-    },
-    {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "pubDate": "Mon, 30 Nov 2026 10:17:10 GMT"
-    },
-    {
-      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "description": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-      "pubDate": "Sun, 29 Nov 2026 23:19:35 GMT"
-    },
-    {
-      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-      "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
-      "description": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
-      "pubDate": "Mon, 30 Nov 2026 05:46:03 GMT"
-    },
-    {
-      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
-      "description": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
-      "pubDate": "Mon, 30 Nov 2026 06:28:29 GMT"
-    },
-    {
-      "title": "Why Senegal's president is threatening to dissolve parliament",
-      "link": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
-      "description": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
-      "pubDate": "Mon, 30 Nov 2026 11:35:34 GMT"
-    },
-    {
-      "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
-      "description": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
-      "pubDate": "Mon, 30 Nov 2026 07:52:13 GMT"
     }
   ]
 }
