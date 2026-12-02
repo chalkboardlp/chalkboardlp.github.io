@@ -1,109 +1,151 @@
 {
-  "updated": "2026-12-01T10:53:41.694900+00:00",
+  "updated": "2026-12-02T08:59:58.277301+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-      "pubDate": "Tue, 01 Dec 2026 02:05:08 GMT"
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "pubDate": "Wed, 02 Dec 2026 04:45:43 GMT"
     },
     {
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-      "description": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-      "pubDate": "Tue, 01 Dec 2026 07:59:30 GMT"
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "description": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+      "pubDate": "Wed, 02 Dec 2026 00:23:36 GMT"
     },
     {
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "description": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
-      "pubDate": "Tue, 01 Dec 2026 09:58:55 GMT"
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "description": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "pubDate": "Wed, 02 Dec 2026 04:17:13 GMT"
     },
     {
-      "title": "Anthropic says it has found potential flaws in encryption technology",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-      "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-      "pubDate": "Tue, 01 Dec 2026 08:40:34 GMT"
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "description": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "pubDate": "Wed, 02 Dec 2026 05:04:02 GMT"
     },
     {
-      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
-      "description": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
-      "pubDate": "Tue, 01 Dec 2026 07:33:52 GMT"
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+      "description": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+      "pubDate": "Wed, 02 Dec 2026 01:15:13 GMT"
     },
     {
-      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-      "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-      "description": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
-      "pubDate": "Mon, 30 Nov 2026 20:25:07 GMT"
+      "title": "Ugandan music legend Jose Chameleone dies aged 47",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+      "description": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+      "pubDate": "Wed, 02 Dec 2026 07:54:45 GMT"
     },
     {
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "pubDate": "Mon, 30 Nov 2026 22:03:24 GMT"
+      "title": "Chinese cuisine gains Unesco cultural heritage status",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+      "description": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
+      "pubDate": "Wed, 02 Dec 2026 08:23:26 GMT"
     },
     {
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "description": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "pubDate": "Mon, 30 Nov 2026 18:41:40 GMT"
+      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+      "link": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+      "description": "The man said he targeted the woman so that he would receive the death penalty.",
+      "pubDate": "Wed, 02 Dec 2026 07:19:41 GMT"
     },
     {
-      "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
-      "link": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
-      "description": "The 75-year-old, who managed the band for 35 years, died in London on Monday.",
-      "pubDate": "Tue, 01 Dec 2026 10:31:00 GMT"
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+      "description": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+      "pubDate": "Tue, 01 Dec 2026 22:32:29 GMT"
     },
     {
-      "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
-      "description": "Eight people have been arrested across three Australian states for helping fugitive murderer Dezi Freeman.",
-      "pubDate": "Tue, 01 Dec 2026 06:41:45 GMT"
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+      "description": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
+      "pubDate": "Tue, 01 Dec 2026 17:24:49 GMT"
     },
     {
-      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
-      "link": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
-      "description": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
-      "pubDate": "Tue, 01 Dec 2026 00:57:54 GMT"
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "description": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "pubDate": "Tue, 01 Dec 2026 17:47:29 GMT"
     },
     {
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-      "description": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-      "pubDate": "Mon, 30 Nov 2026 19:37:09 GMT"
+      "title": "California officials vote to strip John Wayne's name from airport",
+      "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+      "description": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+      "pubDate": "Wed, 02 Dec 2026 02:40:16 GMT"
+    },
+    {
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "description": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+      "pubDate": "Tue, 01 Dec 2026 13:46:27 GMT"
+    },
+    {
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+      "description": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+      "pubDate": "Tue, 01 Dec 2026 15:36:57 GMT"
+    },
+    {
+      "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
+      "description": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
+      "pubDate": "Tue, 01 Dec 2026 16:44:17 GMT"
+    },
+    {
+      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+      "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+      "description": "Defence lawyers for the former Philippine president question the existence of a  death squad in the city where he was once mayor.",
+      "pubDate": "Tue, 01 Dec 2026 14:11:21 GMT"
+    },
+    {
+      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+      "link": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+      "description": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
+      "pubDate": "Tue, 01 Dec 2026 19:24:34 GMT"
+    },
+    {
+      "title": "French mother sentenced to 16 years for role as IS propagandist",
+      "link": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+      "description": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
+      "pubDate": "Tue, 01 Dec 2026 11:16:35 GMT"
+    },
+    {
+      "title": "Ford to end car production in Germany after more than 100 years",
+      "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "description": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+      "pubDate": "Tue, 01 Dec 2026 13:54:09 GMT"
+    },
+    {
+      "title": "Watch: How Warren Buffett became a billionaire through investing",
+      "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+      "description": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+      "pubDate": "Wed, 02 Dec 2026 04:49:26 GMT"
+    },
+    {
+      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+      "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+      "description": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+      "pubDate": "Wed, 02 Dec 2026 01:54:24 GMT"
+    },
+    {
+      "title": "Trump given ‘magnificent’ rug with his face on it",
+      "link": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+      "description": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+      "pubDate": "Tue, 01 Dec 2026 19:43:01 GMT"
+    },
+    {
+      "title": "Inside a West Bank church set on fire by Israeli extremists",
+      "link": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+      "description": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+      "pubDate": "Tue, 01 Dec 2026 19:05:05 GMT"
     },
     {
       "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
       "link": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
       "description": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
       "pubDate": "Mon, 30 Nov 2026 20:30:14 GMT"
-    },
-    {
-      "title": "Who are Spain's People's Party and what do they stand for?",
-      "link": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
-      "description": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
-      "pubDate": "Mon, 30 Nov 2026 17:08:12 GMT"
-    },
-    {
-      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-      "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-      "description": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
-      "pubDate": "Mon, 30 Nov 2026 09:12:54 GMT"
-    },
-    {
-      "title": "Spain's far right eyeing role in power for first time in 51 years",
-      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-      "description": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-      "pubDate": "Mon, 30 Nov 2026 06:03:19 GMT"
-    },
-    {
-      "title": "Watch: Flight aborts landing at LAX due to earthquake",
-      "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "description": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
-      "pubDate": "Sun, 29 Nov 2026 00:15:37 GMT"
     },
     {
       "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
@@ -127,7 +169,7 @@
       "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
       "link": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
       "description": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
-      "pubDate": "Tue, 01 Dec 2026 00:40:19 GMT"
+      "pubDate": "Tue, 01 Dec 2026 15:17:25 GMT"
     },
     {
       "title": "Spain's likely new leader looks to his right as coalition looms",
