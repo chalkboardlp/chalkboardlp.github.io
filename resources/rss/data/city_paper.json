@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-02T08:59:59.625897+00:00",
+  "updated": "2026-12-03T11:33:15.998890+00:00",
   "source": "The City Paper",
   "feedUrl": "https://thecitypaperbogota.com/feed/",
   "articles": [
+    {
+      "title": "Cartagena’s cruise ambitions face a bigger test beyond the port",
+      "link": "https://thecitypaperbogota.com/news/cartagenas-cruise-ambitions-face-a-bigger-test-beyond-the-port/",
+      "description": "Colombia&#8217;s Caribbean jewel plans a COP 60 billion terminal expansion to accommodate larger cruise ships and up to 3,500 embarking passengers. But infrastructure, tourist protection, security and the management of its historic centre will be equally important to the city&#8217;s ambitions. CARTAGENA &#8211; Cartagena is preparing to strengthen its position in the Caribbean cruise industry, [&#8230;]",
+      "pubDate": "Wed, 02 Dec 2026 13:05:13 +0000"
+    },
     {
       "title": "How to Savour the Best Coffee in Bogotá’s Historic La Candelaria",
       "link": "https://thecitypaperbogota.com/bogota/how-to-savour-the-best-coffee-in-bogotas-historic-la-candelaria/",
@@ -146,12 +152,6 @@
       "link": "https://thecitypaperbogota.com/news/de-la-espriella-orders-temporary-militarization-of-cucuta/",
       "description": "The temporary deployment of the Army in Norte de Santander&#8217;s capital follows the assassination of a former senior municipal official and a series of bomb attacks, as the government confronts expanding criminal networks along the Venezuelan border. President Abelardo de la Espriella has ordered the temporary militarization of Cúcuta, the capital of Norte de Santander, [&#8230;]",
       "pubDate": "Fri, 30 Oct 2026 16:46:01 +0000"
-    },
-    {
-      "title": "De la Espriella Takes His Crime Crackdown to Bogotá With 172 Arrests",
-      "link": "https://thecitypaperbogota.com/news/de-la-espriella-takes-his-crime-crackdown-to-bogota-with-172-arrests/",
-      "description": "The President’s personal involvement in high-profile police raids, his pledge to govern from within Colombia and proposal for military control in southern Bogotá is putting a hardline security strategy to the test. President Abelardo de la Espriella took his escalating campaign against urban crime to Bogotá on Wednesday, personally accompanying security forces during Operation Kratos, [&#8230;]",
-      "pubDate": "Thu, 29 Oct 2026 14:44:56 +0000"
     }
   ]
 }
