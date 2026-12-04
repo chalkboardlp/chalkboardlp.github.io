@@ -1,25 +1,37 @@
 {
-  "updated": "2026-12-04T07:54:50.053899+00:00",
+  "updated": "2026-12-04T16:59:01.038320+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-      "pubDate": "Fri, 04 Dec 2026 07:16:32 GMT"
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "pubDate": "Fri, 04 Dec 2026 15:41:38 GMT"
     },
     {
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "pubDate": "Fri, 04 Dec 2026 16:09:39 GMT"
+    },
+    {
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
       "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "description": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+      "description": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
       "pubDate": "Fri, 04 Dec 2026 04:38:48 GMT"
     },
     {
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
       "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "description": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-      "pubDate": "Fri, 04 Dec 2026 07:12:22 GMT"
+      "description": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "pubDate": "Fri, 04 Dec 2026 12:00:42 GMT"
+    },
+    {
+      "title": "Wall Street to launch all-night share trading",
+      "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+      "pubDate": "Fri, 04 Dec 2026 13:26:00 GMT"
     },
     {
       "title": "Exiled opposition leader Edmundo González returns to Venezuela",
@@ -34,10 +46,40 @@
       "pubDate": "Fri, 04 Dec 2026 01:41:18 GMT"
     },
     {
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "description": "Economists had expected the economy to add 90,000 in the month.",
+      "pubDate": "Fri, 04 Dec 2026 14:59:42 GMT"
+    },
+    {
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+      "description": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+      "pubDate": "Fri, 04 Dec 2026 14:55:25 GMT"
+    },
+    {
       "title": "Number of billionaires hits record high, banking giant says",
       "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
       "pubDate": "Fri, 04 Dec 2026 01:51:56 GMT"
+    },
+    {
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+      "description": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+      "pubDate": "Fri, 04 Dec 2026 09:59:28 GMT"
+    },
+    {
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "description": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+      "pubDate": "Fri, 04 Dec 2026 16:52:39 GMT"
+    },
+    {
+      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+      "description": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+      "pubDate": "Fri, 04 Dec 2026 13:37:02 GMT"
     },
     {
       "title": "New York City to ban fast e-bikes after fatal crashes",
@@ -88,88 +130,22 @@
       "pubDate": "Thu, 03 Dec 2026 16:46:35 GMT"
     },
     {
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-      "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-      "pubDate": "Thu, 03 Dec 2026 09:49:12 GMT"
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
+      "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+      "description": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+      "pubDate": "Fri, 04 Dec 2026 16:00:32 GMT"
     },
     {
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-      "description": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-      "pubDate": "Thu, 03 Dec 2026 18:50:25 GMT"
+      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+      "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+      "description": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
+      "pubDate": "Fri, 04 Dec 2026 14:52:51 GMT"
     },
     {
-      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-      "link": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-      "description": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
-      "pubDate": "Thu, 03 Dec 2026 14:52:17 GMT"
-    },
-    {
-      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-      "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-      "description": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
-      "pubDate": "Thu, 03 Dec 2026 10:41:17 GMT"
-    },
-    {
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "description": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-      "pubDate": "Thu, 03 Dec 2026 15:17:53 GMT"
-    },
-    {
-      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-      "link": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-      "description": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
-      "pubDate": "Thu, 03 Dec 2026 14:20:47 GMT"
-    },
-    {
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-      "description": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
-      "pubDate": "Thu, 03 Dec 2026 09:28:18 GMT"
-    },
-    {
-      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
-      "description": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
-      "pubDate": "Thu, 03 Dec 2026 12:44:57 GMT"
-    },
-    {
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-      "description": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-      "pubDate": "Thu, 03 Dec 2026 13:56:25 GMT"
-    },
-    {
-      "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-      "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-      "description": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
-      "pubDate": "Thu, 03 Dec 2026 23:15:32 GMT"
-    },
-    {
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "description": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "pubDate": "Wed, 02 Dec 2026 23:41:16 GMT"
-    },
-    {
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "description": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-      "pubDate": "Thu, 03 Dec 2026 03:46:06 GMT"
-    },
-    {
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-      "description": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-      "pubDate": "Wed, 02 Dec 2026 10:18:44 GMT"
-    },
-    {
-      "title": "What we learned from Jensen Huang's tense Senate hearing",
-      "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-      "description": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
-      "pubDate": "Thu, 03 Dec 2026 22:57:43 GMT"
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "pubDate": "Fri, 04 Dec 2026 14:19:25 GMT"
     },
     {
       "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
@@ -178,19 +154,13 @@
       "pubDate": "Thu, 03 Dec 2026 17:17:29 GMT"
     },
     {
-      "title": "How El Niño is impacting global weather",
-      "link": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
-      "description": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
-      "pubDate": "Thu, 03 Dec 2026 18:02:08 GMT"
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
+      "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "description": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+      "pubDate": "Thu, 03 Dec 2026 22:57:43 GMT"
     },
     {
-      "title": "What we know about the Senegal migrant boat tragedy",
-      "link": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-      "description": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
-      "pubDate": "Thu, 03 Dec 2026 16:26:47 GMT"
-    },
-    {
-      "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+      "title": "The Taliban didn't ban the use of women's names - but it's complicated",
       "link": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
       "description": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
       "pubDate": "Thu, 03 Dec 2026 22:59:13 GMT"
