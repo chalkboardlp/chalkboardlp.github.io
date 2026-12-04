@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-03T11:33:15.998890+00:00",
+  "updated": "2026-12-04T07:54:52.022728+00:00",
   "source": "The City Paper",
   "feedUrl": "https://thecitypaperbogota.com/feed/",
   "articles": [
+    {
+      "title": "The Magdalena River’s Living Heritage Recognized by UNESCO",
+      "link": "https://thecitypaperbogota.com/news/the-magdalena-rivers-living-heritage-recognized-by-unesco/",
+      "description": "Colombia&#8217;s centuries-old tradition of artisanal fishing, shaped by generations of riverine communities, has been inscribed on UNESCO&#8217;s Representative List of the Intangible Cultural Heritage of Humanity. BOGOTÁ &#8211; The Magdalena River has long been more than a waterway. It is a geographical and historical artery that has carried Colombia&#8217;s people, commerce, migrations and cultural traditions [&#8230;]",
+      "pubDate": "Thu, 03 Dec 2026 18:23:39 +0000"
+    },
+    {
+      "title": "Colombia’s Christmas fireworks put people, wildlife and forests at risk",
+      "link": "https://thecitypaperbogota.com/news/colombias-christmas-fireworks-put-people-wildlife-and-forests-at-risk/",
+      "description": "The Alborada in Medellín marked the start of December with a night of widespread fireworks. Colombia now faces a growing public-safety and environmental challenge amid an increasingly severe El Niño. BOGOTÁ &#8211; The arrival of December in Colombia is traditionally heralded by fireworks, illuminated streets and celebrations that stretch late into the night. But the [&#8230;]",
+      "pubDate": "Thu, 03 Dec 2026 12:09:04 +0000"
+    },
     {
       "title": "Cartagena’s cruise ambitions face a bigger test beyond the port",
       "link": "https://thecitypaperbogota.com/news/cartagenas-cruise-ambitions-face-a-bigger-test-beyond-the-port/",
@@ -140,18 +152,6 @@
       "link": "https://thecitypaperbogota.com/news/de-la-espriella-renews-military-offensive-against-dissidents-after-planadas-bombing/",
       "description": "Colombia’s Abelardo de la Espriella has vowed to intensify airstrikes, special operations and aerial coca eradication following a wave of terror attacks across Tolima, Huila and Cauca that left civilians dead, including a two-month-old baby. President Abelardo de la Espriella announced Monday that he will intensify Colombia&#8217;s military offensive against illegal armed groups following a [&#8230;]",
       "pubDate": "Tue, 03 Nov 2026 10:15:37 +0000"
-    },
-    {
-      "title": "British National Arrested with Silenced Pistol in Medellín’s Parque Lleras",
-      "link": "https://thecitypaperbogota.com/news/british-national-arrested-with-silenced-pistol-in-medellins-parque-lleras/",
-      "description": "Leigh Simon Elston, 38, was carrying a CZ handgun, a silencer and 24 rounds of ammunition when police stopped him in the city&#8217;s main nightlife district of El Poblado. Mayor Federico Gutiérrez says security operations will continue. MEDELLÍN — A 38-year-old UK national wanted by police in Wales was arrested in Medellín after officers discovered [&#8230;]",
-      "pubDate": "Mon, 02 Nov 2026 20:10:06 +0000"
-    },
-    {
-      "title": "De la Espriella orders temporary militarization of Cúcuta",
-      "link": "https://thecitypaperbogota.com/news/de-la-espriella-orders-temporary-militarization-of-cucuta/",
-      "description": "The temporary deployment of the Army in Norte de Santander&#8217;s capital follows the assassination of a former senior municipal official and a series of bomb attacks, as the government confronts expanding criminal networks along the Venezuelan border. President Abelardo de la Espriella has ordered the temporary militarization of Cúcuta, the capital of Norte de Santander, [&#8230;]",
-      "pubDate": "Fri, 30 Oct 2026 16:46:01 +0000"
     }
   ]
 }
