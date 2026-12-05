@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-05T07:42:42.800434+00:00",
+  "updated": "2026-12-05T17:12:29.033287+00:00",
   "source": "The City Paper",
   "feedUrl": "https://thecitypaperbogota.com/feed/",
   "articles": [
+    {
+      "title": "The British Cemetery in Bogotá: Bringing forgotten lives out of the shadows",
+      "link": "https://thecitypaperbogota.com/bogota/the-british-cemetery-in-bogota-bringing-forgotten-lives-out-of-the-shadows/",
+      "description": "A new bilingual book by British author Richard McColl explores the extraordinary history of Bogotá&#8217;s British Cemetery, uncovering the lives of railway pioneers, diplomats, governesses, exiles and even criminals whose stories form an overlooked chapter of Colombia&#8217;s past. BOGOTÁ &#8211; Behind high walls and beneath the shade of old acacia and pine trees in Bogotá&#8217;s [&#8230;]",
+      "pubDate": "Sat, 05 Dec 2026 10:44:43 +0000"
+    },
     {
       "title": "The Magdalena River’s Living Heritage Recognized by UNESCO",
       "link": "https://thecitypaperbogota.com/news/the-magdalena-rivers-living-heritage-recognized-by-unesco/",
@@ -146,12 +152,6 @@
       "link": "https://thecitypaperbogota.com/news/why-does-the-earth-keep-shaking-in-chaparral-tolima/",
       "description": "An unusual seismic swarm in the central lowlands of Colombia has produced more than 1,400 recorded earthquakes since September. A magnitude 5.6 tremor on Tuesday morning, felt as far away as Bogotá, has renewed questions about the geological forces beneath Tolima. BOGOTÁ — It was a sudden wake-up call for Bogotá when, at 4:13 a.m. [&#8230;]",
       "pubDate": "Tue, 03 Nov 2026 20:31:28 +0000"
-    },
-    {
-      "title": "De la Espriella Renews Military Offensive Against Dissidents After Planadas Bombing",
-      "link": "https://thecitypaperbogota.com/news/de-la-espriella-renews-military-offensive-against-dissidents-after-planadas-bombing/",
-      "description": "Colombia’s Abelardo de la Espriella has vowed to intensify airstrikes, special operations and aerial coca eradication following a wave of terror attacks across Tolima, Huila and Cauca that left civilians dead, including a two-month-old baby. President Abelardo de la Espriella announced Monday that he will intensify Colombia&#8217;s military offensive against illegal armed groups following a [&#8230;]",
-      "pubDate": "Tue, 03 Nov 2026 10:15:37 +0000"
     }
   ]
 }

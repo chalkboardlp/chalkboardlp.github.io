@@ -1,37 +1,25 @@
 {
-  "updated": "2026-12-05T07:42:41.429260+00:00",
+  "updated": "2026-12-05T17:12:26.928439+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "pubDate": "Sat, 05 Dec 2026 03:44:06 GMT"
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "pubDate": "Sat, 05 Dec 2026 15:39:33 GMT"
     },
     {
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-      "description": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-      "pubDate": "Sat, 05 Dec 2026 05:25:10 GMT"
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "pubDate": "Sat, 05 Dec 2026 10:04:08 GMT"
     },
     {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "pubDate": "Sat, 05 Dec 2026 03:57:42 GMT"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "pubDate": "Sat, 05 Dec 2026 03:48:08 GMT"
-    },
-    {
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-      "pubDate": "Fri, 04 Dec 2026 19:02:19 GMT"
+      "pubDate": "Sat, 05 Dec 2026 12:28:39 GMT"
     },
     {
       "title": "Highway tunnel fire in China kills 26, state media reports",
@@ -40,16 +28,52 @@
       "pubDate": "Sat, 05 Dec 2026 06:05:38 GMT"
     },
     {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "pubDate": "Sat, 05 Dec 2026 03:48:08 GMT"
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "pubDate": "Sat, 05 Dec 2026 10:59:40 GMT"
+    },
+    {
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "pubDate": "Sat, 05 Dec 2026 08:54:40 GMT"
+    },
+    {
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "pubDate": "Sat, 05 Dec 2026 03:44:06 GMT"
+    },
+    {
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "pubDate": "Sat, 05 Dec 2026 15:11:37 GMT"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "pubDate": "Sat, 05 Dec 2026 15:55:50 GMT"
+    },
+    {
       "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
       "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
       "description": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
       "pubDate": "Sat, 05 Dec 2026 01:42:21 GMT"
     },
     {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "pubDate": "Sat, 05 Dec 2026 06:57:02 GMT"
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "pubDate": "Fri, 04 Dec 2026 21:55:57 GMT"
     },
     {
       "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
@@ -64,12 +88,6 @@
       "pubDate": "Sat, 05 Dec 2026 02:08:26 GMT"
     },
     {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled  last-minute bid to halt the execution.",
-      "pubDate": "Sat, 05 Dec 2026 02:00:24 GMT"
-    },
-    {
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
@@ -82,28 +100,10 @@
       "pubDate": "Fri, 04 Dec 2026 17:17:58 GMT"
     },
     {
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-      "description": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-      "pubDate": "Sat, 05 Dec 2026 00:11:33 GMT"
-    },
-    {
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "pubDate": "Sat, 05 Dec 2026 02:34:15 GMT"
-    },
-    {
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "pubDate": "Fri, 04 Dec 2026 20:54:46 GMT"
-    },
-    {
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "pubDate": "Fri, 04 Dec 2026 21:55:57 GMT"
     },
     {
       "title": "Second US judge blocks Trump's plan to build giant arch",
@@ -114,7 +114,7 @@
     {
       "title": "Meet the face behind a viral AI chatbot",
       "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-      "description": "An AI chatbot modeled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
       "pubDate": "Sat, 05 Dec 2026 06:56:25 GMT"
     },
     {
@@ -142,6 +142,24 @@
       "pubDate": "Thu, 03 Dec 2026 17:17:29 GMT"
     },
     {
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "description": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "pubDate": "Sat, 05 Dec 2026 00:11:33 GMT"
+    },
+    {
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "pubDate": "Fri, 04 Dec 2026 19:02:19 GMT"
+    },
+    {
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "pubDate": "Sat, 05 Dec 2026 06:02:51 GMT"
+    },
+    {
       "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
       "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
       "description": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
@@ -152,48 +170,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
       "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
       "pubDate": "Sat, 05 Dec 2026 01:32:28 GMT"
-    },
-    {
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "description": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-      "pubDate": "Fri, 04 Dec 2026 16:52:39 GMT"
-    },
-    {
-      "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-      "link": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-      "description": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
-      "pubDate": "Thu, 03 Dec 2026 22:59:13 GMT"
-    },
-    {
-      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-      "description": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-      "pubDate": "Thu, 03 Dec 2026 18:48:17 GMT"
-    },
-    {
-      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "description": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-      "pubDate": "Thu, 03 Dec 2026 00:31:07 GMT"
-    },
-    {
-      "title": "Afghans face deportation from US despite fears for their safety",
-      "link": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-      "description": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-      "pubDate": "Thu, 03 Dec 2026 03:32:31 GMT"
-    },
-    {
-      "title": "What we know about the Senegal migrant boat tragedy",
-      "link": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-      "description": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
-      "pubDate": "Thu, 03 Dec 2026 16:26:47 GMT"
-    },
-    {
-      "title": "Malawi motorists spend days in queues as shortages drive up prices",
-      "link": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
-      "description": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
-      "pubDate": "Thu, 03 Dec 2026 00:31:39 GMT"
     }
   ]
 }
