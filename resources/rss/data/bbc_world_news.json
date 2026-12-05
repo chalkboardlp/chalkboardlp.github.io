@@ -1,13 +1,19 @@
 {
-  "updated": "2026-12-05T17:12:26.928439+00:00",
+  "updated": "2026-12-05T23:15:47.315397+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "pubDate": "Sat, 05 Dec 2026 21:48:29 GMT"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "pubDate": "Sat, 05 Dec 2026 15:39:33 GMT"
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "pubDate": "Sat, 05 Dec 2026 23:09:51 GMT"
     },
     {
       "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
@@ -16,10 +22,34 @@
       "pubDate": "Sat, 05 Dec 2026 10:04:08 GMT"
     },
     {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "pubDate": "Sat, 05 Dec 2026 20:46:13 GMT"
+    },
+    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "pubDate": "Sat, 05 Dec 2026 12:28:39 GMT"
+      "pubDate": "Sat, 05 Dec 2026 19:04:15 GMT"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "pubDate": "Sat, 05 Dec 2026 18:55:01 GMT"
+    },
+    {
+      "title": "Trump renames California forest after film star John Wayne",
+      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "pubDate": "Sat, 05 Dec 2026 16:59:38 GMT"
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "pubDate": "Sat, 05 Dec 2026 20:16:36 GMT"
     },
     {
       "title": "Highway tunnel fire in China kills 26, state media reports",
@@ -28,22 +58,16 @@
       "pubDate": "Sat, 05 Dec 2026 06:05:38 GMT"
     },
     {
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "pubDate": "Sat, 05 Dec 2026 15:55:50 GMT"
+    },
+    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
       "pubDate": "Sat, 05 Dec 2026 03:48:08 GMT"
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "pubDate": "Sat, 05 Dec 2026 10:59:40 GMT"
-    },
-    {
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-      "pubDate": "Sat, 05 Dec 2026 08:54:40 GMT"
     },
     {
       "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
@@ -52,64 +76,10 @@
       "pubDate": "Sat, 05 Dec 2026 03:44:06 GMT"
     },
     {
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-      "pubDate": "Sat, 05 Dec 2026 15:11:37 GMT"
-    },
-    {
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "pubDate": "Sat, 05 Dec 2026 15:55:50 GMT"
-    },
-    {
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-      "description": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-      "pubDate": "Sat, 05 Dec 2026 01:42:21 GMT"
-    },
-    {
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "pubDate": "Fri, 04 Dec 2026 21:55:57 GMT"
-    },
-    {
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "pubDate": "Fri, 04 Dec 2026 18:34:47 GMT"
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "pubDate": "Sat, 05 Dec 2026 02:08:26 GMT"
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "pubDate": "Fri, 04 Dec 2026 18:19:52 GMT"
-    },
-    {
-      "title": "Chris Hemsworth charged at by man at Avengers event",
-      "link": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-      "description": "Australian police have charged a 27-year-old with causing public nuisance.",
-      "pubDate": "Fri, 04 Dec 2026 17:17:58 GMT"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "pubDate": "Sat, 05 Dec 2026 02:34:15 GMT"
-    },
-    {
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-      "pubDate": "Sat, 05 Dec 2026 01:32:05 GMT"
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "description": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "pubDate": "Sat, 05 Dec 2026 22:59:01 GMT"
     },
     {
       "title": "Meet the face behind a viral AI chatbot",
@@ -130,22 +100,16 @@
       "pubDate": "Fri, 04 Dec 2026 23:00:13 GMT"
     },
     {
-      "title": "How deadly riots in Indonesia's Papua region unfolded",
-      "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-      "description": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-      "pubDate": "Fri, 04 Dec 2026 16:00:32 GMT"
-    },
-    {
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "description": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-      "pubDate": "Thu, 03 Dec 2026 17:17:29 GMT"
-    },
-    {
       "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
       "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
       "description": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
       "pubDate": "Sat, 05 Dec 2026 00:11:33 GMT"
+    },
+    {
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "description": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
+      "pubDate": "Sat, 05 Dec 2026 08:54:40 GMT"
     },
     {
       "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
@@ -170,6 +134,12 @@
       "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
       "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
       "pubDate": "Sat, 05 Dec 2026 01:32:28 GMT"
+    },
+    {
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "description": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "pubDate": "Sat, 05 Dec 2026 01:42:21 GMT"
     }
   ]
 }
