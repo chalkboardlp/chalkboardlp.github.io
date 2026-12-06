@@ -1,13 +1,49 @@
 {
-  "updated": "2026-12-06T03:59:00.381621+00:00",
+  "updated": "2026-12-06T13:27:33.126413+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
+    {
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "description": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "pubDate": "Sun, 06 Dec 2026 10:51:18 GMT"
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "description": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "pubDate": "Sun, 06 Dec 2026 12:17:02 GMT"
+    },
     {
       "title": "US military executes Fort Hood attacker by firing squad",
       "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "pubDate": "Sat, 05 Dec 2026 21:48:29 GMT"
+    },
+    {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "description": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
+      "pubDate": "Sun, 06 Dec 2026 13:24:41 GMT"
+    },
+    {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "pubDate": "Sat, 05 Dec 2026 20:46:13 GMT"
+    },
+    {
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "description": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "pubDate": "Sun, 06 Dec 2026 08:58:29 GMT"
+    },
+    {
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "description": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "pubDate": "Sun, 06 Dec 2026 12:09:52 GMT"
     },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -22,19 +58,13 @@
       "pubDate": "Sat, 05 Dec 2026 10:04:08 GMT"
     },
     {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "pubDate": "Sat, 05 Dec 2026 20:46:13 GMT"
-    },
-    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "pubDate": "Sat, 05 Dec 2026 19:04:15 GMT"
     },
     {
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
       "pubDate": "Sat, 05 Dec 2026 18:55:01 GMT"
@@ -70,10 +100,16 @@
       "pubDate": "Sat, 05 Dec 2026 03:48:08 GMT"
     },
     {
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "pubDate": "Sat, 05 Dec 2026 03:44:06 GMT"
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "pubDate": "Sun, 06 Dec 2026 13:04:25 GMT"
+    },
+    {
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "description": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "pubDate": "Sun, 06 Dec 2026 02:39:16 GMT"
     },
     {
       "title": "Watch: What we know about attack on Pakistan mine",
@@ -94,10 +130,10 @@
       "pubDate": "Fri, 04 Dec 2026 14:19:25 GMT"
     },
     {
-      "title": "Why are Cubans scavenging for goods on a beach?",
-      "link": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
-      "pubDate": "Fri, 04 Dec 2026 23:00:13 GMT"
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "description": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "pubDate": "Sun, 06 Dec 2026 01:04:36 GMT"
     },
     {
       "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
@@ -118,28 +154,10 @@
       "pubDate": "Fri, 04 Dec 2026 19:02:19 GMT"
     },
     {
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-      "pubDate": "Sat, 05 Dec 2026 06:02:51 GMT"
-    },
-    {
-      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-      "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-      "description": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-      "pubDate": "Fri, 04 Dec 2026 20:03:12 GMT"
-    },
-    {
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "pubDate": "Sat, 05 Dec 2026 01:32:28 GMT"
-    },
-    {
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-      "description": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-      "pubDate": "Sat, 05 Dec 2026 01:42:21 GMT"
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "link": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "description": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+      "pubDate": "Sat, 05 Dec 2026 23:02:49 GMT"
     }
   ]
 }
