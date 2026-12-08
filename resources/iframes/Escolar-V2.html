@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingresando…</title>
+<style>
+  body { font-family: system-ui, sans-serif; display: grid; place-items: center; height: 100vh; margin: 0; }
+</style>
+</head>
+<body>
+  <p>Ingresando, un momento…</p>
+
+  <!--
+    EDITA ESTO:
+    1) action: la URL a la que el sitio envía el formulario de login
+       (en el sitio: clic derecho en el login > Inspeccionar > busca <form action="...">)
+    2) name de cada input: deben coincidir con los del formulario original
+       (ej.: username/password, user/pass, email/password)
+    3) value: tus credenciales
+  -->
+  <form id="login" action="https://education.eb.com/es?target=https://escolar.eb.com/" method="POST">
+    <input type="hidden" name="username" value="howardco">
+    <input type="hidden" name="password" value="howardco">
+    <noscript><button type="submit">Ingresar</button></noscript>
+  </form>
+
+  <script>
+    document.getElementById('login').submit();
+  </script>
+  
+  
+  <script> 
+document.oncontextmenu = function() { 
+    return false; 
+};
+</script>
+  
+</body>
+</html>
