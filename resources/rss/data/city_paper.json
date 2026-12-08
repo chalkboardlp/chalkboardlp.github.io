@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-07T15:16:23.815230+00:00",
+  "updated": "2026-12-08T04:26:06.038625+00:00",
   "source": "The City Paper",
   "feedUrl": "https://thecitypaperbogota.com/feed/",
   "articles": [
+    {
+      "title": "Doris Salcedo Clashes With Colombia’s Ministry of Culture Over the Future of Fragmentos",
+      "link": "https://thecitypaperbogota.com/news/doris-salcedo-clashes-with-colombias-ministry-of-culture-over-the-future-of-fragmentos/",
+      "description": "The internationally acclaimed Colombian artist warns that the government is depriving her landmark installation of the resources needed to operate. Culture Minister Paola Holguín disputes the allegations, citing financial commitments already made and an unresolved legal dispute over the building. BOGOTÁ &#8211; One of Colombia&#8217;s most seminal contemporary artworks has become the center of an [&#8230;]",
+      "pubDate": "Mon, 07 Dec 2026 21:59:26 +0000"
+    },
     {
       "title": "The British Cemetery in Bogotá: Bringing forgotten lives out of the shadows",
       "link": "https://thecitypaperbogota.com/bogota/the-british-cemetery-in-bogota-bringing-forgotten-lives-out-of-the-shadows/",
@@ -146,12 +152,6 @@
       "link": "https://thecitypaperbogota.com/news/truck-bomb-explodes-near-patia-on-colombias-pan-american-highway/",
       "description": "An explosives-laden dump truck targeting a police substation in El Estrecho, southwest Cauca, was detonated before security forces could intercept it, resulting in one victim, six injured and damaging nearby homes and businesses. POPAYÁN &#8211; An explosives-laden dump truck exploded Wednesday morning near a police substation in El Estrecho, municipality of Patía, in Colombia&#8217;s southwest  [&#8230;]",
       "pubDate": "Wed, 04 Nov 2026 17:13:04 +0000"
-    },
-    {
-      "title": "Why Does the Earth Keep Shaking in Chaparral, Tolima?",
-      "link": "https://thecitypaperbogota.com/news/why-does-the-earth-keep-shaking-in-chaparral-tolima/",
-      "description": "An unusual seismic swarm in the central lowlands of Colombia has produced more than 1,400 recorded earthquakes since September. A magnitude 5.6 tremor on Tuesday morning, felt as far away as Bogotá, has renewed questions about the geological forces beneath Tolima. BOGOTÁ — It was a sudden wake-up call for Bogotá when, at 4:13 a.m. [&#8230;]",
-      "pubDate": "Tue, 03 Nov 2026 20:31:28 +0000"
     }
   ]
 }
