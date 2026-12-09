@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-09T02:36:58.426829+00:00",
+  "updated": "2026-12-09T16:38:46.737015+00:00",
   "source": "The City Paper",
   "feedUrl": "https://thecitypaperbogota.com/feed/",
   "articles": [
+    {
+      "title": "Expoartesanías 2026: Artisan treasures worth discovering in Bogotá",
+      "link": "https://thecitypaperbogota.com/news/expoartesanias-2026-artisan-treasures-worth-discovering-in-bogota/",
+      "description": "From the woollen ruanas of Boyacá and the intricate mochilas of the Wayuu and Arhuaco peoples to Wounaan weaving, hand-painted ceramics and the remarkable Flor de Inírida, the 36th edition of Expoartesanías offers a journey through Colombia&#8217;s cultural heritage, with an international pavilion bringing together craftsmanship from across the world. BOGOTÁ &#8211; There are few [&#8230;]",
+      "pubDate": "Wed, 09 Dec 2026 12:19:51 +0000"
+    },
     {
       "title": "Doris Salcedo Clashes With Colombia’s Ministry of Culture Over the Future of Fragmentos",
       "link": "https://thecitypaperbogota.com/news/doris-salcedo-clashes-with-colombias-ministry-of-culture-over-the-future-of-fragmentos/",
@@ -146,12 +152,6 @@
       "link": "https://thecitypaperbogota.com/news/airbus-explores-investment-to-develop-colombias-aviation-sector/",
       "description": "The Toulouse-based aircraft manufacturer will send representatives to Bogotá next week as the De la Espriella government looks to attract industrial investment and strengthen the country’s role in aviation. BOGOTÁ — Colombia is seeking a place in the global aerospace supply chain as Airbus prepares to explore investment opportunities in the country, opening discussions that [&#8230;]",
       "pubDate": "Thu, 05 Nov 2026 12:35:19 +0000"
-    },
-    {
-      "title": "Truck Bomb Explodes Near Patía on Colombia’s Pan-American Highway",
-      "link": "https://thecitypaperbogota.com/news/truck-bomb-explodes-near-patia-on-colombias-pan-american-highway/",
-      "description": "An explosives-laden dump truck targeting a police substation in El Estrecho, southwest Cauca, was detonated before security forces could intercept it, resulting in one victim, six injured and damaging nearby homes and businesses. POPAYÁN &#8211; An explosives-laden dump truck exploded Wednesday morning near a police substation in El Estrecho, municipality of Patía, in Colombia&#8217;s southwest  [&#8230;]",
-      "pubDate": "Wed, 04 Nov 2026 17:13:04 +0000"
     }
   ]
 }
