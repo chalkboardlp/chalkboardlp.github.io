@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-11T00:07:58.914654+00:00",
+  "updated": "2026-12-11T15:02:14.994828+00:00",
   "source": "The City Paper",
   "feedUrl": "https://thecitypaperbogota.com/feed/",
   "articles": [
+    {
+      "title": "Colombia Es Música Sacra takes Bogotá’s sacred music festival on a journey through six regions",
+      "link": "https://thecitypaperbogota.com/news/colombia-es-musica-sacra-takes-bogotas-sacred-music-festival-on-a-journey-through-six-regions/",
+      "description": "The fifth edition of the Festival Internacional de Música Sacra de Bogotá’s national tour will bring 18 cultural activities and 100 artists to six Colombian destinations between December 2026 and February 2027, including earthquake-affected Manizales and Quibdó, in a programme celebrating musical heritage, regional identity and the role of culture in social reconciliation. BOGOTÁ &#8211; [&#8230;]",
+      "pubDate": "Fri, 11 Dec 2026 12:10:27 +0000"
+    },
     {
       "title": "Drone targets Colombia’s Abelardo De la Espriella, Washington vows retaliation",
       "link": "https://thecitypaperbogota.com/news/drone-targets-colombias-abelardo-de-la-espriella-washington-vows-retaliation/",
@@ -146,12 +152,6 @@
       "link": "https://thecitypaperbogota.com/news/colombias-seventh-airstrike-opens-new-front-in-fight-against-farc-near-venezuelan-border/",
       "description": "Colombia&#8217;s military launched its seventh aerial bombing operation under President Abelardo de la Espriella on Monday, November 9, targeting a camp belonging to the FARC dissident Frente 33 in the rural municipality of Tibú, Norte de Santander. The operation comes just ten days after an airstrike against an ELN encampment in Venezuela&#8217;s Apure state, reportedly [&#8230;]",
       "pubDate": "Tue, 10 Nov 2026 12:54:06 +0000"
-    },
-    {
-      "title": "Qatar Airways opens a new aviation corridor between Bogotá, Caracas and Doha",
-      "link": "https://thecitypaperbogota.com/business/qatar-airways-opens-a-new-aviation-corridor-between-bogota-caracas-and-doha/",
-      "description": "The launch of the airline&#8217;s twice-weekly South American service offers more than a new connection for Colombians. Its strategic importance may lie in linking Venezuela&#8217;s vast energy resources with Gulf investment capital and opening a new gateway between Latin America, the Middle East and Asia. BOGOTÁ &#8211; After months of changes to its launch schedule, [&#8230;]",
-      "pubDate": "Sat, 07 Nov 2026 12:43:19 +0000"
     }
   ]
 }
