@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-10T06:52:23.985545+00:00",
+  "updated": "2026-12-11T00:07:58.914654+00:00",
   "source": "The City Paper",
   "feedUrl": "https://thecitypaperbogota.com/feed/",
   "articles": [
+    {
+      "title": "Drone targets Colombia’s Abelardo De la Espriella, Washington vows retaliation",
+      "link": "https://thecitypaperbogota.com/news/drone-targets-colombias-abelardo-de-la-espriella-washington-vows-retaliation/",
+      "description": "An explosive-carrying drone reportedly aimed at President Abelardo De la Espriella&#8217;s helicopter struck a residential property in southern Colombia, killing one civilian and prompting strong condemnation from Washington. BOGOTÁ &#8211; Colombia&#8217;s President Abelardo De la Espriella escaped an apparent assassination attempt on Wednesday after an explosive-carrying drone targeted his helicopter during his arrival in Pasto, [&#8230;]",
+      "pubDate": "Thu, 10 Dec 2026 12:46:08 +0000"
+    },
     {
       "title": "Expoartesanías 2026: Artisan treasures worth discovering in Bogotá",
       "link": "https://thecitypaperbogota.com/news/expoartesanias-2026-artisan-treasures-worth-discovering-in-bogota/",
@@ -146,12 +152,6 @@
       "link": "https://thecitypaperbogota.com/business/qatar-airways-opens-a-new-aviation-corridor-between-bogota-caracas-and-doha/",
       "description": "The launch of the airline&#8217;s twice-weekly South American service offers more than a new connection for Colombians. Its strategic importance may lie in linking Venezuela&#8217;s vast energy resources with Gulf investment capital and opening a new gateway between Latin America, the Middle East and Asia. BOGOTÁ &#8211; After months of changes to its launch schedule, [&#8230;]",
       "pubDate": "Sat, 07 Nov 2026 12:43:19 +0000"
-    },
-    {
-      "title": "Airbus explores investment to develop Colombia’s aviation sector",
-      "link": "https://thecitypaperbogota.com/news/airbus-explores-investment-to-develop-colombias-aviation-sector/",
-      "description": "The Toulouse-based aircraft manufacturer will send representatives to Bogotá next week as the De la Espriella government looks to attract industrial investment and strengthen the country’s role in aviation. BOGOTÁ — Colombia is seeking a place in the global aerospace supply chain as Airbus prepares to explore investment opportunities in the country, opening discussions that [&#8230;]",
-      "pubDate": "Thu, 05 Nov 2026 12:35:19 +0000"
     }
   ]
 }
