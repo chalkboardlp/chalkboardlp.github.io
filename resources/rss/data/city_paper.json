@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-14T05:03:57.983491+00:00",
+  "updated": "2026-12-14T22:34:54.287581+00:00",
   "source": "The City Paper",
   "feedUrl": "https://thecitypaperbogota.com/feed/",
   "articles": [
+    {
+      "title": "Colombia’s De la Espriella: ‘Petro Deserves to Rot in a U.S. Prison’",
+      "link": "https://thecitypaperbogota.com/news/colombias-de-la-espriella-petro-deserves-to-rot-in-a-u-s-prison/",
+      "description": "BOGOTÁ &#8211; Colombian President Abelardo de la Espriella has directly accused former president Gustavo Petro of instigating an assassination attempt against him, while implicating opposition leader and former presidential candidate Iván Cepeda in what he describes as a coordinated campaign to undermine his government. In a scathing open letter addressed to the Colombian people and [&#8230;]",
+      "pubDate": "Mon, 14 Dec 2026 14:11:36 +0000"
+    },
     {
       "title": "Colombia Es Música Sacra takes Bogotá’s sacred music festival on a journey through six regions",
       "link": "https://thecitypaperbogota.com/news/colombia-es-musica-sacra-takes-bogotas-sacred-music-festival-on-a-journey-through-six-regions/",
@@ -146,12 +152,6 @@
       "link": "https://thecitypaperbogota.com/bogota/bogotas-teatro-mayor-announces-major-2027-cultural-season/",
       "description": "BOGOTÁ &#8211; The 2027 cultural calendar is set for an extraordinary year. The Teatro Mayor Julio Mario Santo Domingo has unveiled next year&#8217;s season, a programme of 152 performances spanning opera, classical music, dance, theatre and contemporary artistic expression, reaffirming the institution&#8217;s position as one of Colombia&#8217;s leading cultural stages and an important meeting point [&#8230;]",
       "pubDate": "Tue, 10 Nov 2026 17:15:25 +0000"
-    },
-    {
-      "title": "Colombia’s Seventh Airstrike Opens New Front in Fight Against FARC Near Venezuelan Border",
-      "link": "https://thecitypaperbogota.com/news/colombias-seventh-airstrike-opens-new-front-in-fight-against-farc-near-venezuelan-border/",
-      "description": "Colombia&#8217;s military launched its seventh aerial bombing operation under President Abelardo de la Espriella on Monday, November 9, targeting a camp belonging to the FARC dissident Frente 33 in the rural municipality of Tibú, Norte de Santander. The operation comes just ten days after an airstrike against an ELN encampment in Venezuela&#8217;s Apure state, reportedly [&#8230;]",
-      "pubDate": "Tue, 10 Nov 2026 12:54:06 +0000"
     }
   ]
 }
