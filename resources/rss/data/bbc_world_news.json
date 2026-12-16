@@ -1,13 +1,91 @@
 {
-  "updated": "2026-12-16T08:03:49.397474+00:00",
+  "updated": "2026-12-16T18:56:12.959829+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "pubDate": "Wed, 16 Dec 2026 14:22:58 GMT"
+    },
+    {
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "description": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "pubDate": "Wed, 16 Dec 2026 16:54:50 GMT"
+    },
+    {
+      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "pubDate": "Wed, 16 Dec 2026 18:08:21 GMT"
+    },
+    {
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "pubDate": "Wed, 16 Dec 2026 14:21:56 GMT"
+    },
+    {
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "pubDate": "Wed, 16 Dec 2026 17:46:06 GMT"
+    },
+    {
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "description": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "pubDate": "Wed, 16 Dec 2026 17:45:34 GMT"
+    },
+    {
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+      "description": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "pubDate": "Wed, 16 Dec 2026 05:41:11 GMT"
+    },
+    {
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+      "description": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+      "pubDate": "Wed, 16 Dec 2026 13:27:46 GMT"
+    },
+    {
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+      "description": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+      "pubDate": "Wed, 16 Dec 2026 18:10:29 GMT"
+    },
+    {
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "description": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "pubDate": "Wed, 16 Dec 2026 16:02:12 GMT"
+    },
+    {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "description": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "pubDate": "Wed, 16 Dec 2026 05:53:15 GMT"
+      "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "pubDate": "Wed, 16 Dec 2026 10:02:36 GMT"
+    },
+    {
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "description": "The US court did not name the officials involved and no-one in Ghana has been  charged over the matter.",
+      "pubDate": "Wed, 16 Dec 2026 15:46:04 GMT"
+    },
+    {
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "description": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+      "pubDate": "Wed, 16 Dec 2026 07:38:40 GMT"
+    },
+    {
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+      "description": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.",
+      "pubDate": "Wed, 16 Dec 2026 00:07:01 GMT"
     },
     {
       "title": "G20 exposes rifts between Trump and allies on Russia",
@@ -16,106 +94,16 @@
       "pubDate": "Wed, 16 Dec 2026 01:44:27 GMT"
     },
     {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "pubDate": "Tue, 15 Dec 2026 21:32:38 GMT"
+      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+      "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
+      "pubDate": "Wed, 16 Dec 2026 11:44:47 GMT"
     },
     {
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "pubDate": "Tue, 15 Dec 2026 18:02:43 GMT"
-    },
-    {
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "pubDate": "Tue, 15 Dec 2026 17:02:38 GMT"
-    },
-    {
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "pubDate": "Tue, 15 Dec 2026 19:32:53 GMT"
-    },
-    {
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-      "pubDate": "Tue, 15 Dec 2026 18:22:58 GMT"
-    },
-    {
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-      "pubDate": "Tue, 15 Dec 2026 14:46:47 GMT"
-    },
-    {
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "description": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-      "pubDate": "Tue, 15 Dec 2026 11:00:17 GMT"
-    },
-    {
-      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "pubDate": "Tue, 15 Dec 2026 16:49:01 GMT"
-    },
-    {
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "description": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-      "pubDate": "Tue, 15 Dec 2026 16:49:17 GMT"
-    },
-    {
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "description": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-      "pubDate": "Tue, 15 Dec 2026 11:32:52 GMT"
-    },
-    {
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "description": "Authorities say three people received minor injuries and that the airport is running as normal.",
-      "pubDate": "Tue, 15 Dec 2026 12:51:18 GMT"
-    },
-    {
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "description": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-      "pubDate": "Tue, 15 Dec 2026 17:32:27 GMT"
-    },
-    {
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "description": "Global standards on aircraft accident investigations require countries to make reports public.",
-      "pubDate": "Tue, 15 Dec 2026 11:29:12 GMT"
-    },
-    {
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "description": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-      "pubDate": "Tue, 15 Dec 2026 11:21:45 GMT"
-    },
-    {
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-      "description": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-      "pubDate": "Tue, 15 Dec 2026 11:08:09 GMT"
-    },
-    {
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "description": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "pubDate": "Tue, 15 Dec 2026 07:53:08 GMT"
-    },
-    {
-      "title": "South Africa's poet laureate Wally Serote dies aged 82",
-      "link": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-      "description": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-      "pubDate": "Tue, 15 Dec 2026 11:19:06 GMT"
+      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+      "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+      "description": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+      "pubDate": "Wed, 16 Dec 2026 02:42:29 GMT"
     },
     {
       "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
@@ -130,31 +118,19 @@
       "pubDate": "Tue, 15 Dec 2026 04:14:31 GMT"
     },
     {
-      "title": "Massive search operation after mine explosion in West Bengal",
-      "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-      "description": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-      "pubDate": "Tue, 15 Dec 2026 11:15:07 GMT"
-    },
-    {
-      "title": "'Some of them I do not like': Trump on G20 leaders",
-      "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-      "description": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "pubDate": "Tue, 15 Dec 2026 07:42:28 GMT"
-    },
-    {
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-      "pubDate": "Mon, 14 Dec 2026 21:38:18 GMT"
-    },
-    {
       "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
       "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
       "description": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
       "pubDate": "Wed, 16 Dec 2026 00:23:55 GMT"
     },
     {
-      "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+      "description": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+      "pubDate": "Wed, 16 Dec 2026 06:09:13 GMT"
+    },
+    {
+      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
       "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
       "description": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
       "pubDate": "Wed, 16 Dec 2026 04:54:22 GMT"
@@ -182,12 +158,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
       "description": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
       "pubDate": "Tue, 15 Dec 2026 00:03:13 GMT"
-    },
-    {
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "description": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-      "pubDate": "Mon, 14 Dec 2026 14:56:59 GMT"
     }
   ]
 }
