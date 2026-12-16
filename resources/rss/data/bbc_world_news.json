@@ -1,43 +1,55 @@
 {
-  "updated": "2026-12-15T16:47:40.407400+00:00",
+  "updated": "2026-12-16T08:03:49.397474+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "description": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "pubDate": "Tue, 15 Dec 2026 10:24:52 GMT"
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "description": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "pubDate": "Wed, 16 Dec 2026 05:53:15 GMT"
     },
     {
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "pubDate": "Tue, 15 Dec 2026 08:47:52 GMT"
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "pubDate": "Wed, 16 Dec 2026 01:44:27 GMT"
     },
     {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "pubDate": "Tue, 15 Dec 2026 15:28:02 GMT"
+      "pubDate": "Tue, 15 Dec 2026 21:32:38 GMT"
     },
     {
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-      "description": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-      "pubDate": "Tue, 15 Dec 2026 07:53:41 GMT"
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "pubDate": "Tue, 15 Dec 2026 18:02:43 GMT"
     },
     {
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "description": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "pubDate": "Tue, 15 Dec 2026 14:06:38 GMT"
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "pubDate": "Tue, 15 Dec 2026 17:02:38 GMT"
     },
     {
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "description": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-      "pubDate": "Tue, 15 Dec 2026 11:32:52 GMT"
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "pubDate": "Tue, 15 Dec 2026 19:32:53 GMT"
+    },
+    {
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "pubDate": "Tue, 15 Dec 2026 18:22:58 GMT"
+    },
+    {
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "pubDate": "Tue, 15 Dec 2026 14:46:47 GMT"
     },
     {
       "title": "Oklahoma town reels after police force quits following violent traffic stop",
@@ -46,10 +58,22 @@
       "pubDate": "Tue, 15 Dec 2026 11:00:17 GMT"
     },
     {
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "description": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-      "pubDate": "Tue, 15 Dec 2026 11:21:45 GMT"
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "pubDate": "Tue, 15 Dec 2026 16:49:01 GMT"
+    },
+    {
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "description": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "pubDate": "Tue, 15 Dec 2026 16:49:17 GMT"
+    },
+    {
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "description": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "pubDate": "Tue, 15 Dec 2026 11:32:52 GMT"
     },
     {
       "title": "Three people injured after planes clip tails at JFK airport in New York",
@@ -58,16 +82,22 @@
       "pubDate": "Tue, 15 Dec 2026 12:51:18 GMT"
     },
     {
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "description": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-      "pubDate": "Tue, 15 Dec 2026 04:14:31 GMT"
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+      "description": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+      "pubDate": "Tue, 15 Dec 2026 17:32:27 GMT"
     },
     {
       "title": "Top court asks for Air India crash report to be submitted confidentially",
       "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
       "description": "Global standards on aircraft accident investigations require countries to make reports public.",
       "pubDate": "Tue, 15 Dec 2026 11:29:12 GMT"
+    },
+    {
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "description": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "pubDate": "Tue, 15 Dec 2026 11:21:45 GMT"
     },
     {
       "title": "US star Dionne Warwick, 86, announces retirement from performing",
@@ -88,10 +118,16 @@
       "pubDate": "Tue, 15 Dec 2026 11:19:06 GMT"
     },
     {
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "description": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "pubDate": "Tue, 15 Dec 2026 15:06:25 GMT"
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "pubDate": "Tue, 15 Dec 2026 17:42:03 GMT"
+    },
+    {
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "description": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "pubDate": "Tue, 15 Dec 2026 04:14:31 GMT"
     },
     {
       "title": "Massive search operation after mine explosion in West Bengal",
@@ -100,28 +136,34 @@
       "pubDate": "Tue, 15 Dec 2026 11:15:07 GMT"
     },
     {
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-      "pubDate": "Mon, 14 Dec 2026 21:38:18 GMT"
-    },
-    {
       "title": "'Some of them I do not like': Trump on G20 leaders",
       "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
       "description": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
       "pubDate": "Tue, 15 Dec 2026 07:42:28 GMT"
     },
     {
-      "title": "Satellite images reveal scale of Serbia blast damage",
-      "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-      "description": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
-      "pubDate": "Mon, 14 Dec 2026 18:07:22 GMT"
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+      "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+      "pubDate": "Mon, 14 Dec 2026 21:38:18 GMT"
     },
     {
-      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-      "link": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-      "description": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-      "pubDate": "Mon, 14 Dec 2026 23:08:01 GMT"
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "description": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "pubDate": "Wed, 16 Dec 2026 00:23:55 GMT"
+    },
+    {
+      "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+      "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "description": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "pubDate": "Wed, 16 Dec 2026 04:54:22 GMT"
+    },
+    {
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "description": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+      "pubDate": "Wed, 16 Dec 2026 00:25:42 GMT"
     },
     {
       "title": "How India became the world's 'protest capital'",
@@ -130,16 +172,16 @@
       "pubDate": "Tue, 15 Dec 2026 00:31:52 GMT"
     },
     {
+      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+      "link": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+      "description": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
+      "pubDate": "Mon, 14 Dec 2026 23:08:01 GMT"
+    },
+    {
       "title": "Will the Nvidia scandal help rival chip makers?",
       "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
       "description": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
       "pubDate": "Tue, 15 Dec 2026 00:03:13 GMT"
-    },
-    {
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "pubDate": "Sun, 13 Dec 2026 19:02:42 GMT"
     },
     {
       "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
