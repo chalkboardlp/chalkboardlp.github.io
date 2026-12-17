@@ -1,19 +1,31 @@
 {
-  "updated": "2026-12-17T00:56:30.679838+00:00",
+  "updated": "2026-12-17T07:17:17.072837+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "description": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "pubDate": "Thu, 17 Dec 2026 06:10:50 GMT"
+    },
+    {
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "pubDate": "Wed, 16 Dec 2026 20:46:34 GMT"
+      "pubDate": "Thu, 17 Dec 2026 04:43:02 GMT"
     },
     {
       "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "pubDate": "Wed, 16 Dec 2026 14:22:58 GMT"
+    },
+    {
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "description": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "pubDate": "Thu, 17 Dec 2026 00:59:09 GMT"
     },
     {
       "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
@@ -26,6 +38,12 @@
       "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
       "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
       "pubDate": "Wed, 16 Dec 2026 14:21:56 GMT"
+    },
+    {
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "description": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "pubDate": "Thu, 17 Dec 2026 02:00:49 GMT"
     },
     {
       "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
@@ -82,22 +100,10 @@
       "pubDate": "Wed, 16 Dec 2026 16:02:12 GMT"
     },
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "pubDate": "Wed, 16 Dec 2026 10:02:36 GMT"
-    },
-    {
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-      "description": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-      "pubDate": "Wed, 16 Dec 2026 07:38:40 GMT"
-    },
-    {
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-      "description": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.",
-      "pubDate": "Wed, 16 Dec 2026 00:07:01 GMT"
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+      "pubDate": "Thu, 17 Dec 2026 01:51:07 GMT"
     },
     {
       "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
@@ -124,10 +130,16 @@
       "pubDate": "Wed, 16 Dec 2026 11:44:47 GMT"
     },
     {
-      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-      "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-      "description": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
-      "pubDate": "Wed, 16 Dec 2026 02:42:29 GMT"
+      "title": "Young Africans hired to play video games for Chinese players",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "description": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "pubDate": "Thu, 17 Dec 2026 01:28:36 GMT"
+    },
+    {
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "description": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+      "pubDate": "Thu, 17 Dec 2026 01:42:43 GMT"
     },
     {
       "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
@@ -158,18 +170,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
       "description": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
       "pubDate": "Wed, 16 Dec 2026 00:25:42 GMT"
-    },
-    {
-      "title": "How India became the world's 'protest capital'",
-      "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-      "description": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-      "pubDate": "Tue, 15 Dec 2026 00:31:52 GMT"
-    },
-    {
-      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-      "link": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-      "description": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-      "pubDate": "Mon, 14 Dec 2026 23:08:01 GMT"
     }
   ]
 }
