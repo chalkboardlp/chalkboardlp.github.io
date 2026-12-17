@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-16T18:56:12.959829+00:00",
+  "updated": "2026-12-17T00:56:30.679838+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "pubDate": "Wed, 16 Dec 2026 20:46:34 GMT"
+    },
     {
       "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
@@ -10,16 +16,10 @@
       "pubDate": "Wed, 16 Dec 2026 14:22:58 GMT"
     },
     {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "description": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "pubDate": "Wed, 16 Dec 2026 16:54:50 GMT"
-    },
-    {
-      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-      "pubDate": "Wed, 16 Dec 2026 18:08:21 GMT"
+      "pubDate": "Wed, 16 Dec 2026 21:50:42 GMT"
     },
     {
       "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
@@ -28,10 +28,10 @@
       "pubDate": "Wed, 16 Dec 2026 14:21:56 GMT"
     },
     {
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "pubDate": "Wed, 16 Dec 2026 17:46:06 GMT"
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "description": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "pubDate": "Wed, 16 Dec 2026 19:26:16 GMT"
     },
     {
       "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
@@ -40,10 +40,10 @@
       "pubDate": "Wed, 16 Dec 2026 17:45:34 GMT"
     },
     {
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-      "description": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-      "pubDate": "Wed, 16 Dec 2026 05:41:11 GMT"
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "pubDate": "Wed, 16 Dec 2026 17:46:06 GMT"
     },
     {
       "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
@@ -52,10 +52,28 @@
       "pubDate": "Wed, 16 Dec 2026 13:27:46 GMT"
     },
     {
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+      "description": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "pubDate": "Wed, 16 Dec 2026 05:41:11 GMT"
+    },
+    {
+      "title": "Latvian security guard jailed for spying for Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "description": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "pubDate": "Wed, 16 Dec 2026 22:15:30 GMT"
+    },
+    {
       "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
       "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
       "description": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
       "pubDate": "Wed, 16 Dec 2026 18:10:29 GMT"
+    },
+    {
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "description": "The US court did not name the officials involved and no-one in Ghana has been  charged over the matter.",
+      "pubDate": "Wed, 16 Dec 2026 15:46:04 GMT"
     },
     {
       "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
@@ -70,12 +88,6 @@
       "pubDate": "Wed, 16 Dec 2026 10:02:36 GMT"
     },
     {
-      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-      "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-      "description": "The US court did not name the officials involved and no-one in Ghana has been  charged over the matter.",
-      "pubDate": "Wed, 16 Dec 2026 15:46:04 GMT"
-    },
-    {
       "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
       "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
       "description": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
@@ -86,6 +98,18 @@
       "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
       "description": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.",
       "pubDate": "Wed, 16 Dec 2026 00:07:01 GMT"
+    },
+    {
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "description": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "pubDate": "Wed, 16 Dec 2026 21:30:21 GMT"
+    },
+    {
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+      "pubDate": "Wed, 16 Dec 2026 21:19:43 GMT"
     },
     {
       "title": "G20 exposes rifts between Trump and allies on Russia",
@@ -106,16 +130,10 @@
       "pubDate": "Wed, 16 Dec 2026 02:42:29 GMT"
     },
     {
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "pubDate": "Tue, 15 Dec 2026 17:42:03 GMT"
-    },
-    {
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "description": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-      "pubDate": "Tue, 15 Dec 2026 04:14:31 GMT"
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "description": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "pubDate": "Thu, 17 Dec 2026 00:30:57 GMT"
     },
     {
       "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
@@ -152,12 +170,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
       "description": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
       "pubDate": "Mon, 14 Dec 2026 23:08:01 GMT"
-    },
-    {
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "description": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "pubDate": "Tue, 15 Dec 2026 00:03:13 GMT"
     }
   ]
 }
