@@ -1,13 +1,25 @@
 {
-  "updated": "2026-12-18T12:41:18.213682+00:00",
+  "updated": "2026-12-18T18:06:03.251914+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "pubDate": "Fri, 18 Dec 2026 10:44:25 GMT"
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "pubDate": "Fri, 18 Dec 2026 15:16:26 GMT"
+    },
+    {
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "pubDate": "Fri, 18 Dec 2026 12:49:23 GMT"
+    },
+    {
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "pubDate": "Fri, 18 Dec 2026 15:51:58 GMT"
     },
     {
       "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
@@ -16,52 +28,28 @@
       "pubDate": "Fri, 18 Dec 2026 08:22:27 GMT"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-      "pubDate": "Fri, 18 Dec 2026 10:55:10 GMT"
-    },
-    {
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "description": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "pubDate": "Fri, 18 Dec 2026 03:13:59 GMT"
-    },
-    {
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "description": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
-      "pubDate": "Fri, 18 Dec 2026 11:57:00 GMT"
-    },
-    {
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
       "pubDate": "Fri, 18 Dec 2026 07:48:21 GMT"
     },
     {
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "pubDate": "Fri, 18 Dec 2026 07:06:04 GMT"
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "description": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "pubDate": "Fri, 18 Dec 2026 16:24:32 GMT"
     },
     {
-      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-      "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-      "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-      "pubDate": "Fri, 18 Dec 2026 07:05:36 GMT"
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+      "description": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+      "pubDate": "Fri, 18 Dec 2026 14:43:54 GMT"
     },
     {
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "pubDate": "Fri, 18 Dec 2026 02:02:10 GMT"
-    },
-    {
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "pubDate": "Thu, 17 Dec 2026 22:13:02 GMT"
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "description": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "pubDate": "Fri, 18 Dec 2026 12:34:50 GMT"
     },
     {
       "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
@@ -70,16 +58,28 @@
       "pubDate": "Fri, 18 Dec 2026 01:30:09 GMT"
     },
     {
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "pubDate": "Fri, 18 Dec 2026 08:12:12 GMT"
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "pubDate": "Fri, 18 Dec 2026 07:05:36 GMT"
+    },
+    {
+      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
+      "link": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
+      "description": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
+      "pubDate": "Fri, 18 Dec 2026 15:46:31 GMT"
     },
     {
       "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
       "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
       "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
       "pubDate": "Thu, 17 Dec 2026 07:52:54 GMT"
+    },
+    {
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "pubDate": "Fri, 18 Dec 2026 14:21:37 GMT"
     },
     {
       "title": "Watch: Why is the US population growing at its lowest rate in history?",
@@ -100,12 +100,6 @@
       "pubDate": "Wed, 16 Dec 2026 21:30:21 GMT"
     },
     {
-      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-      "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-      "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-      "pubDate": "Wed, 16 Dec 2026 21:19:43 GMT"
-    },
-    {
       "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
       "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
       "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
@@ -115,7 +109,7 @@
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "pubDate": "Fri, 18 Dec 2026 11:56:13 GMT"
+      "pubDate": "Fri, 18 Dec 2026 16:25:48 GMT"
     },
     {
       "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
