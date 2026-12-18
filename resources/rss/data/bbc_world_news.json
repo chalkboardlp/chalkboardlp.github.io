@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:37:41.932219+00:00",
+  "updated": "2026-12-18T05:18:22.174053+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
@@ -7,25 +7,13 @@
       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "pubDate": "Thu, 17 Dec 2026 22:21:37 GMT"
+      "pubDate": "Thu, 17 Dec 2026 23:57:19 GMT"
     },
     {
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "description": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "pubDate": "Thu, 17 Dec 2026 11:20:14 GMT"
-    },
-    {
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "pubDate": "Thu, 17 Dec 2026 15:55:52 GMT"
-    },
-    {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "pubDate": "Thu, 17 Dec 2026 16:38:34 GMT"
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "pubDate": "Fri, 18 Dec 2026 02:02:10 GMT"
     },
     {
       "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
@@ -34,10 +22,28 @@
       "pubDate": "Thu, 17 Dec 2026 23:22:33 GMT"
     },
     {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "pubDate": "Fri, 18 Dec 2026 00:32:48 GMT"
+    },
+    {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "pubDate": "Thu, 17 Dec 2026 16:38:34 GMT"
+    },
+    {
       "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
       "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
       "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
       "pubDate": "Thu, 17 Dec 2026 22:13:02 GMT"
+    },
+    {
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "description": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "pubDate": "Thu, 17 Dec 2026 11:20:14 GMT"
     },
     {
       "title": "At least 13 killed by mudslide in Peruvian Andes",
@@ -112,12 +118,6 @@
       "pubDate": "Thu, 17 Dec 2026 02:00:49 GMT"
     },
     {
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "description": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "pubDate": "Thu, 17 Dec 2026 06:22:05 GMT"
-    },
-    {
       "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
       "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
       "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
@@ -148,34 +148,34 @@
       "pubDate": "Wed, 16 Dec 2026 01:44:27 GMT"
     },
     {
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "description": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "pubDate": "Fri, 18 Dec 2026 00:34:48 GMT"
+    },
+    {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "pubDate": "Fri, 18 Dec 2026 00:02:50 GMT"
+    },
+    {
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "description": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "pubDate": "Fri, 18 Dec 2026 00:17:57 GMT"
+    },
+    {
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
       "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "description": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-      "pubDate": "Thu, 17 Dec 2026 18:26:09 GMT"
+      "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+      "pubDate": "Fri, 18 Dec 2026 02:38:57 GMT"
     },
     {
       "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
       "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
       "description": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
       "pubDate": "Thu, 17 Dec 2026 00:30:57 GMT"
-    },
-    {
-      "title": "Young Africans hired to play video games for Chinese players",
-      "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
-      "description": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-      "pubDate": "Thu, 17 Dec 2026 01:28:36 GMT"
-    },
-    {
-      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-      "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
-      "description": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
-      "pubDate": "Thu, 17 Dec 2026 01:42:43 GMT"
-    },
-    {
-      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-      "description": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-      "pubDate": "Wed, 16 Dec 2026 00:23:55 GMT"
     }
   ]
 }
