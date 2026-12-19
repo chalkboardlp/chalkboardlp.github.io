@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-18T21:57:39.197693+00:00",
+  "updated": "2026-12-19T01:16:29.610237+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "pubDate": "Fri, 18 Dec 2026 23:54:54 GMT"
+    },
+    {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "pubDate": "Sat, 19 Dec 2026 00:12:39 GMT"
+    },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -16,10 +28,10 @@
       "pubDate": "Fri, 18 Dec 2026 19:55:02 GMT"
     },
     {
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "description": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-      "pubDate": "Fri, 18 Dec 2026 20:23:54 GMT"
+      "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "pubDate": "Sat, 19 Dec 2026 00:33:50 GMT"
     },
     {
       "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
@@ -28,16 +40,16 @@
       "pubDate": "Fri, 18 Dec 2026 21:18:24 GMT"
     },
     {
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "pubDate": "Fri, 18 Dec 2026 12:49:23 GMT"
-    },
-    {
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
       "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
       "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
       "pubDate": "Fri, 18 Dec 2026 19:57:35 GMT"
+    },
+    {
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "pubDate": "Fri, 18 Dec 2026 12:49:23 GMT"
     },
     {
       "title": "German states back commission to assess possible ban on far-right AfD",
@@ -64,10 +76,10 @@
       "pubDate": "Fri, 18 Dec 2026 14:43:54 GMT"
     },
     {
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "description": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "pubDate": "Fri, 18 Dec 2026 12:34:50 GMT"
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "description": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "pubDate": "Sat, 19 Dec 2026 00:16:22 GMT"
     },
     {
       "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
@@ -94,10 +106,22 @@
       "pubDate": "Thu, 17 Dec 2026 01:51:07 GMT"
     },
     {
-      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-      "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-      "description": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-      "pubDate": "Wed, 16 Dec 2026 21:30:21 GMT"
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+      "pubDate": "Fri, 18 Dec 2026 23:01:59 GMT"
+    },
+    {
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "pubDate": "Sat, 19 Dec 2026 00:28:59 GMT"
+    },
+    {
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "description": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+      "pubDate": "Sat, 19 Dec 2026 00:01:55 GMT"
     },
     {
       "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
@@ -110,24 +134,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "pubDate": "Fri, 18 Dec 2026 16:25:48 GMT"
-    },
-    {
-      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-      "description": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-      "pubDate": "Fri, 18 Dec 2026 00:34:48 GMT"
-    },
-    {
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "pubDate": "Fri, 18 Dec 2026 00:02:50 GMT"
-    },
-    {
-      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-      "description": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-      "pubDate": "Fri, 18 Dec 2026 00:17:57 GMT"
     }
   ]
 }
