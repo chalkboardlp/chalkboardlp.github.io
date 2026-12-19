@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-19T13:13:52.517854+00:00",
+  "updated": "2026-12-19T17:38:12.659323+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
+    {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "pubDate": "Sat, 19 Dec 2026 17:22:40 GMT"
+    },
+    {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "pubDate": "Sat, 19 Dec 2026 15:59:59 GMT"
+    },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "pubDate": "Fri, 18 Dec 2026 23:54:54 GMT"
-    },
-    {
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "pubDate": "Sat, 19 Dec 2026 12:37:58 GMT"
-    },
-    {
-      "title": "US says thousands of Somali refugees could be deported",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT"
     },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -28,16 +28,22 @@
       "pubDate": "Sat, 19 Dec 2026 05:13:33 GMT"
     },
     {
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "pubDate": "Sat, 19 Dec 2026 00:33:50 GMT"
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "pubDate": "Sat, 19 Dec 2026 13:01:23 GMT"
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "pubDate": "Sat, 19 Dec 2026 00:12:39 GMT"
+      "title": "US says thousands of Somali refugees could be deported",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT"
+    },
+    {
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "pubDate": "Sat, 19 Dec 2026 12:37:58 GMT"
     },
     {
       "title": "Fiji extends state of disaster as El Niño fuels severe drought",
@@ -52,16 +58,34 @@
       "pubDate": "Fri, 18 Dec 2026 19:55:02 GMT"
     },
     {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "pubDate": "Sat, 19 Dec 2026 00:12:39 GMT"
+    },
+    {
       "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
       "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
       "pubDate": "Sat, 19 Dec 2026 03:33:24 GMT"
     },
     {
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "pubDate": "Sat, 19 Dec 2026 01:13:58 GMT"
+    },
+    {
       "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
       "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
       "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
       "pubDate": "Sat, 19 Dec 2026 03:10:23 GMT"
+    },
+    {
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "pubDate": "Sat, 19 Dec 2026 00:33:50 GMT"
     },
     {
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
