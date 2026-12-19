@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:38:12.659323+00:00",
+  "updated": "2026-12-19T21:15:29.858569+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
@@ -10,16 +10,46 @@
       "pubDate": "Sat, 19 Dec 2026 17:22:40 GMT"
     },
     {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "pubDate": "Sat, 19 Dec 2026 19:12:38 GMT"
+    },
+    {
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
       "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
       "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
       "pubDate": "Sat, 19 Dec 2026 15:59:59 GMT"
     },
     {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "pubDate": "Fri, 18 Dec 2026 23:54:54 GMT"
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "pubDate": "Sat, 19 Dec 2026 19:07:20 GMT"
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT"
+    },
+    {
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "pubDate": "Sat, 19 Dec 2026 04:47:47 GMT"
+    },
+    {
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "pubDate": "Sat, 19 Dec 2026 12:37:58 GMT"
+    },
+    {
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "pubDate": "Sat, 19 Dec 2026 20:38:17 GMT"
     },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -34,70 +64,16 @@
       "pubDate": "Sat, 19 Dec 2026 13:01:23 GMT"
     },
     {
-      "title": "US says thousands of Somali refugees could be deported",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT"
-    },
-    {
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "pubDate": "Sat, 19 Dec 2026 12:37:58 GMT"
-    },
-    {
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "pubDate": "Sat, 19 Dec 2026 04:47:47 GMT"
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "pubDate": "Fri, 18 Dec 2026 19:55:02 GMT"
-    },
-    {
       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
       "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
       "pubDate": "Sat, 19 Dec 2026 00:12:39 GMT"
     },
     {
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "pubDate": "Sat, 19 Dec 2026 03:33:24 GMT"
-    },
-    {
       "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
       "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
       "pubDate": "Sat, 19 Dec 2026 01:13:58 GMT"
-    },
-    {
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "pubDate": "Sat, 19 Dec 2026 03:10:23 GMT"
-    },
-    {
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "pubDate": "Sat, 19 Dec 2026 00:33:50 GMT"
-    },
-    {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "pubDate": "Fri, 18 Dec 2026 19:57:35 GMT"
-    },
-    {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "pubDate": "Fri, 18 Dec 2026 21:18:24 GMT"
     },
     {
       "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
@@ -154,10 +130,10 @@
       "pubDate": "Sat, 19 Dec 2026 00:01:55 GMT"
     },
     {
-      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-      "pubDate": "Fri, 18 Dec 2026 02:38:57 GMT"
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "pubDate": "Sat, 19 Dec 2026 03:33:24 GMT"
     }
   ]
 }
