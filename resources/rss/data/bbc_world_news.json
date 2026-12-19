@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:18:19.387382+00:00",
+  "updated": "2026-12-19T13:13:52.517854+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
@@ -10,10 +10,16 @@
       "pubDate": "Fri, 18 Dec 2026 23:54:54 GMT"
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "pubDate": "Sat, 19 Dec 2026 00:12:39 GMT"
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "pubDate": "Sat, 19 Dec 2026 12:37:58 GMT"
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT"
     },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -22,34 +28,16 @@
       "pubDate": "Sat, 19 Dec 2026 05:13:33 GMT"
     },
     {
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "pubDate": "Sat, 19 Dec 2026 03:33:24 GMT"
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "pubDate": "Fri, 18 Dec 2026 19:55:02 GMT"
-    },
-    {
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
       "pubDate": "Sat, 19 Dec 2026 00:33:50 GMT"
     },
     {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "pubDate": "Fri, 18 Dec 2026 21:18:24 GMT"
-    },
-    {
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "pubDate": "Sat, 19 Dec 2026 03:10:23 GMT"
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "pubDate": "Sat, 19 Dec 2026 00:12:39 GMT"
     },
     {
       "title": "Fiji extends state of disaster as El Niño fuels severe drought",
@@ -58,22 +46,34 @@
       "pubDate": "Sat, 19 Dec 2026 04:47:47 GMT"
     },
     {
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "pubDate": "Fri, 18 Dec 2026 19:55:02 GMT"
+    },
+    {
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "pubDate": "Sat, 19 Dec 2026 03:33:24 GMT"
+    },
+    {
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "pubDate": "Sat, 19 Dec 2026 03:10:23 GMT"
+    },
+    {
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
       "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
       "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
       "pubDate": "Fri, 18 Dec 2026 19:57:35 GMT"
     },
     {
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "pubDate": "Fri, 18 Dec 2026 12:49:23 GMT"
-    },
-    {
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "pubDate": "Fri, 18 Dec 2026 15:51:58 GMT"
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "pubDate": "Fri, 18 Dec 2026 21:18:24 GMT"
     },
     {
       "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
@@ -112,7 +112,7 @@
       "pubDate": "Sat, 19 Dec 2026 01:58:10 GMT"
     },
     {
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
       "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "pubDate": "Fri, 18 Dec 2026 23:01:59 GMT"
