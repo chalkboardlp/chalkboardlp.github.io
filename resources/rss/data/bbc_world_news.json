@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:15:29.858569+00:00",
+  "updated": "2026-12-19T23:53:19.600080+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
@@ -106,6 +106,12 @@
       "pubDate": "Thu, 17 Dec 2026 01:51:07 GMT"
     },
     {
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "pubDate": "Sat, 19 Dec 2026 23:05:29 GMT"
+    },
+    {
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
       "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
@@ -128,12 +134,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
       "description": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
       "pubDate": "Sat, 19 Dec 2026 00:01:55 GMT"
-    },
-    {
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "pubDate": "Sat, 19 Dec 2026 03:33:24 GMT"
     }
   ]
 }
