@@ -1,19 +1,31 @@
 {
-  "updated": "2026-12-19T23:53:19.600080+00:00",
+  "updated": "2026-12-20T04:56:53.099167+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "pubDate": "Sat, 19 Dec 2026 17:22:40 GMT"
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "pubDate": "Sun, 20 Dec 2026 00:05:23 GMT"
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "pubDate": "Sun, 20 Dec 2026 02:00:53 GMT"
     },
     {
       "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
       "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
       "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
       "pubDate": "Sat, 19 Dec 2026 19:12:38 GMT"
+    },
+    {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "pubDate": "Sat, 19 Dec 2026 17:22:40 GMT"
     },
     {
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -40,13 +52,7 @@
       "pubDate": "Sat, 19 Dec 2026 04:47:47 GMT"
     },
     {
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "pubDate": "Sat, 19 Dec 2026 12:37:58 GMT"
-    },
-    {
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "pubDate": "Sat, 19 Dec 2026 20:38:17 GMT"
@@ -112,6 +118,18 @@
       "pubDate": "Sat, 19 Dec 2026 23:05:29 GMT"
     },
     {
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "pubDate": "Sun, 20 Dec 2026 01:15:27 GMT"
+    },
+    {
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "pubDate": "Sun, 20 Dec 2026 00:49:44 GMT"
+    },
+    {
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
       "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
@@ -122,18 +140,6 @@
       "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
       "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "pubDate": "Fri, 18 Dec 2026 23:01:59 GMT"
-    },
-    {
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "pubDate": "Sat, 19 Dec 2026 00:28:59 GMT"
-    },
-    {
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-      "description": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-      "pubDate": "Sat, 19 Dec 2026 00:01:55 GMT"
     }
   ]
 }
