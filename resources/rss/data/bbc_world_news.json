@@ -1,31 +1,37 @@
 {
-  "updated": "2026-12-21T15:13:03.330709+00:00",
+  "updated": "2026-12-21T22:39:18.443039+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "China threatens measures against US laws to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "pubDate": "Mon, 21 Dec 2026 14:30:59 GMT"
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "pubDate": "Mon, 21 Dec 2026 22:31:20 GMT"
     },
     {
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "pubDate": "Mon, 21 Dec 2026 13:26:08 GMT"
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "pubDate": "Mon, 21 Dec 2026 18:35:49 GMT"
     },
     {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "pubDate": "Mon, 21 Dec 2026 13:08:30 GMT"
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "pubDate": "Mon, 21 Dec 2026 17:59:27 GMT"
     },
     {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "pubDate": "Mon, 21 Dec 2026 09:41:29 GMT"
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "pubDate": "Mon, 21 Dec 2026 19:58:49 GMT"
+    },
+    {
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "pubDate": "Mon, 21 Dec 2026 18:58:37 GMT"
     },
     {
       "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
@@ -34,10 +40,10 @@
       "pubDate": "Mon, 21 Dec 2026 00:12:22 GMT"
     },
     {
-      "title": "Many at Stanford want to know why a  student charged with rape returned to class",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "pubDate": "Mon, 21 Dec 2026 02:48:47 GMT"
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "description": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "pubDate": "Mon, 21 Dec 2026 16:47:35 GMT"
     },
     {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -46,16 +52,34 @@
       "pubDate": "Mon, 21 Dec 2026 14:53:39 GMT"
     },
     {
-      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "description": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-      "pubDate": "Mon, 21 Dec 2026 14:29:03 GMT"
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "pubDate": "Mon, 21 Dec 2026 13:08:30 GMT"
+    },
+    {
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "pubDate": "Mon, 21 Dec 2026 13:26:08 GMT"
+    },
+    {
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "pubDate": "Mon, 21 Dec 2026 09:41:29 GMT"
     },
     {
       "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
       "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
       "description": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
       "pubDate": "Mon, 21 Dec 2026 13:01:36 GMT"
+    },
+    {
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "description": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+      "pubDate": "Mon, 21 Dec 2026 15:23:05 GMT"
     },
     {
       "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
@@ -76,10 +100,10 @@
       "pubDate": "Mon, 21 Dec 2026 10:43:28 GMT"
     },
     {
-      "title": "US braces for storm that could bring Christmas travel disruption",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
       "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "description": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "pubDate": "Mon, 21 Dec 2026 12:46:25 GMT"
+      "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "pubDate": "Mon, 21 Dec 2026 19:12:03 GMT"
     },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -166,6 +190,12 @@
       "pubDate": "Sat, 19 Dec 2026 00:16:22 GMT"
     },
     {
+      "title": "Many at Stanford want to know why a  student charged with rape returned to class",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "pubDate": "Mon, 21 Dec 2026 02:48:47 GMT"
+    },
+    {
       "title": "We're optimistic about the new Spanish government",
       "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
       "description": "Some think the new administration will be good for the economy, but others say it is too right wing.",
@@ -174,7 +204,7 @@
     {
       "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
       "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-      "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
       "pubDate": "Mon, 21 Dec 2026 00:28:22 GMT"
     },
     {
@@ -188,12 +218,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
       "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
       "pubDate": "Sun, 20 Dec 2026 00:49:44 GMT"
-    },
-    {
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "pubDate": "Sat, 19 Dec 2026 01:13:58 GMT"
     }
   ]
 }
