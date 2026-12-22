@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:39:18.443039+00:00",
+  "updated": "2026-12-22T03:55:57.903748+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
@@ -7,7 +7,7 @@
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "pubDate": "Mon, 21 Dec 2026 22:31:20 GMT"
+      "pubDate": "Tue, 22 Dec 2026 01:35:15 GMT"
     },
     {
       "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
@@ -25,7 +25,7 @@
       "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
       "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
       "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "pubDate": "Mon, 21 Dec 2026 19:58:49 GMT"
+      "pubDate": "Mon, 21 Dec 2026 22:44:35 GMT"
     },
     {
       "title": "Two polar bears killed in Iceland after rare sighting in country",
@@ -46,10 +46,16 @@
       "pubDate": "Mon, 21 Dec 2026 16:47:35 GMT"
     },
     {
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
+      "pubDate": "Mon, 21 Dec 2026 23:02:47 GMT"
+    },
+    {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
       "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "pubDate": "Mon, 21 Dec 2026 14:53:39 GMT"
+      "pubDate": "Mon, 21 Dec 2026 22:46:57 GMT"
     },
     {
       "title": "European investigators to help Serbia establish cause of deadly explosion",
@@ -103,7 +109,7 @@
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
       "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
       "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "pubDate": "Mon, 21 Dec 2026 19:12:03 GMT"
+      "pubDate": "Tue, 22 Dec 2026 03:36:05 GMT"
     },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -190,7 +196,13 @@
       "pubDate": "Sat, 19 Dec 2026 00:16:22 GMT"
     },
     {
-      "title": "Many at Stanford want to know why a  student charged with rape returned to class",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "pubDate": "Mon, 21 Dec 2026 23:06:49 GMT"
+    },
+    {
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
       "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
       "pubDate": "Mon, 21 Dec 2026 02:48:47 GMT"
@@ -212,12 +224,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
       "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
       "pubDate": "Sat, 19 Dec 2026 23:05:29 GMT"
-    },
-    {
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "pubDate": "Sun, 20 Dec 2026 00:49:44 GMT"
     }
   ]
 }
