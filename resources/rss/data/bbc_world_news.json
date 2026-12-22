@@ -1,13 +1,19 @@
 {
-  "updated": "2026-12-22T03:55:57.903748+00:00",
+  "updated": "2026-12-22T11:33:38.281127+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "pubDate": "Tue, 22 Dec 2026 01:35:15 GMT"
+      "description": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "pubDate": "Tue, 22 Dec 2026 06:54:51 GMT"
+    },
+    {
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "pubDate": "Tue, 22 Dec 2026 06:00:17 GMT"
     },
     {
       "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
@@ -16,10 +22,10 @@
       "pubDate": "Mon, 21 Dec 2026 18:35:49 GMT"
     },
     {
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "pubDate": "Mon, 21 Dec 2026 17:59:27 GMT"
+      "title": "India bans foreigners from joining anti-government protests",
+      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "description": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "pubDate": "Tue, 22 Dec 2026 07:46:08 GMT"
     },
     {
       "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
@@ -28,16 +34,28 @@
       "pubDate": "Mon, 21 Dec 2026 22:44:35 GMT"
     },
     {
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "pubDate": "Mon, 21 Dec 2026 18:58:37 GMT"
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+      "description": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+      "pubDate": "Tue, 22 Dec 2026 09:11:43 GMT"
     },
     {
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "pubDate": "Mon, 21 Dec 2026 00:12:22 GMT"
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "pubDate": "Mon, 21 Dec 2026 17:59:27 GMT"
+    },
+    {
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "description": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "pubDate": "Tue, 22 Dec 2026 09:13:47 GMT"
+    },
+    {
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+      "description": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+      "pubDate": "Mon, 21 Dec 2026 17:38:19 GMT"
     },
     {
       "title": "Greenland's PM says plan made in case he was seized by US",
@@ -46,10 +64,16 @@
       "pubDate": "Mon, 21 Dec 2026 16:47:35 GMT"
     },
     {
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
-      "pubDate": "Mon, 21 Dec 2026 23:02:47 GMT"
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "pubDate": "Tue, 22 Dec 2026 02:55:57 GMT"
+    },
+    {
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "pubDate": "Mon, 21 Dec 2026 18:58:37 GMT"
     },
     {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -76,94 +100,16 @@
       "pubDate": "Mon, 21 Dec 2026 09:41:29 GMT"
     },
     {
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-      "description": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-      "pubDate": "Mon, 21 Dec 2026 13:01:36 GMT"
-    },
-    {
-      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "description": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-      "pubDate": "Mon, 21 Dec 2026 15:23:05 GMT"
-    },
-    {
       "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
       "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
       "description": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
       "pubDate": "Mon, 21 Dec 2026 12:47:35 GMT"
     },
     {
-      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-      "description": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
-      "pubDate": "Mon, 21 Dec 2026 12:15:31 GMT"
-    },
-    {
-      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-      "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-      "description": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
-      "pubDate": "Mon, 21 Dec 2026 10:43:28 GMT"
-    },
-    {
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "pubDate": "Tue, 22 Dec 2026 03:36:05 GMT"
-    },
-    {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "pubDate": "Mon, 21 Dec 2026 03:20:39 GMT"
-    },
-    {
-      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-      "link": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-      "description": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
-      "pubDate": "Mon, 21 Dec 2026 06:10:07 GMT"
-    },
-    {
-      "title": "China detains 60 people in diseased pork scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-      "description": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-      "pubDate": "Mon, 21 Dec 2026 05:06:46 GMT"
-    },
-    {
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-      "pubDate": "Mon, 21 Dec 2026 09:28:34 GMT"
-    },
-    {
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-      "pubDate": "Mon, 21 Dec 2026 04:56:57 GMT"
-    },
-    {
-      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-      "description": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-      "pubDate": "Mon, 21 Dec 2026 05:29:11 GMT"
-    },
-    {
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-      "pubDate": "Mon, 21 Dec 2026 07:25:04 GMT"
-    },
-    {
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-      "pubDate": "Sun, 20 Dec 2026 18:20:30 GMT"
-    },
-    {
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "pubDate": "Sun, 20 Dec 2026 20:05:13 GMT"
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "description": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "pubDate": "Mon, 21 Dec 2026 22:13:31 GMT"
     },
     {
       "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
@@ -202,28 +148,28 @@
       "pubDate": "Mon, 21 Dec 2026 23:06:49 GMT"
     },
     {
-      "title": "Many at Stanford want to know why a student charged with rape returned to class",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "pubDate": "Mon, 21 Dec 2026 02:48:47 GMT"
+      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+      "link": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+      "description": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+      "pubDate": "Tue, 22 Dec 2026 00:34:03 GMT"
+    },
+    {
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "pubDate": "Mon, 21 Dec 2026 00:12:22 GMT"
+    },
+    {
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
+      "pubDate": "Mon, 21 Dec 2026 23:02:47 GMT"
     },
     {
       "title": "We're optimistic about the new Spanish government",
       "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
       "description": "Some think the new administration will be good for the economy, but others say it is too right wing.",
       "pubDate": "Mon, 21 Dec 2026 00:27:51 GMT"
-    },
-    {
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-      "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
-      "pubDate": "Mon, 21 Dec 2026 00:28:22 GMT"
-    },
-    {
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "pubDate": "Sat, 19 Dec 2026 23:05:29 GMT"
     }
   ]
 }
