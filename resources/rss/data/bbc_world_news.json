@@ -1,25 +1,55 @@
 {
-  "updated": "2026-12-22T11:33:38.281127+00:00",
+  "updated": "2026-12-22T19:18:19.933948+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "pubDate": "Tue, 22 Dec 2026 15:18:27 GMT"
+    },
+    {
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "description": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "pubDate": "Tue, 22 Dec 2026 17:58:06 GMT"
+    },
+    {
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "pubDate": "Tue, 22 Dec 2026 12:57:35 GMT"
+    },
+    {
+      "title": "China and EU criticise US move to restrict AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "description": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "pubDate": "Tue, 22 Dec 2026 06:54:51 GMT"
+      "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "pubDate": "Tue, 22 Dec 2026 14:38:28 GMT"
     },
     {
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "pubDate": "Tue, 22 Dec 2026 06:00:17 GMT"
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "pubDate": "Tue, 22 Dec 2026 14:07:48 GMT"
     },
     {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "pubDate": "Mon, 21 Dec 2026 18:35:49 GMT"
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "pubDate": "Tue, 22 Dec 2026 16:41:08 GMT"
+    },
+    {
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "description": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "pubDate": "Tue, 22 Dec 2026 17:11:51 GMT"
+    },
+    {
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "description": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "pubDate": "Tue, 22 Dec 2026 12:47:13 GMT"
     },
     {
       "title": "India bans foreigners from joining anti-government protests",
@@ -28,10 +58,10 @@
       "pubDate": "Tue, 22 Dec 2026 07:46:08 GMT"
     },
     {
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "pubDate": "Mon, 21 Dec 2026 22:44:35 GMT"
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "description": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "pubDate": "Tue, 22 Dec 2026 18:05:19 GMT"
     },
     {
       "title": "Singapore jails man who punched passenger for reclining seat on flight",
@@ -40,16 +70,22 @@
       "pubDate": "Tue, 22 Dec 2026 09:11:43 GMT"
     },
     {
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "pubDate": "Mon, 21 Dec 2026 17:59:27 GMT"
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "pubDate": "Tue, 22 Dec 2026 18:59:35 GMT"
+    },
+    {
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "description": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "pubDate": "Tue, 22 Dec 2026 11:56:42 GMT"
     },
     {
       "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
       "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
       "description": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "pubDate": "Tue, 22 Dec 2026 09:13:47 GMT"
+      "pubDate": "Tue, 22 Dec 2026 17:38:10 GMT"
     },
     {
       "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
@@ -58,52 +94,16 @@
       "pubDate": "Mon, 21 Dec 2026 17:38:19 GMT"
     },
     {
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "description": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "pubDate": "Mon, 21 Dec 2026 16:47:35 GMT"
-    },
-    {
       "title": "US passes bill to ban prediction market bets on death and war",
       "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "pubDate": "Tue, 22 Dec 2026 02:55:57 GMT"
     },
     {
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "pubDate": "Mon, 21 Dec 2026 18:58:37 GMT"
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "pubDate": "Mon, 21 Dec 2026 22:46:57 GMT"
-    },
-    {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "pubDate": "Mon, 21 Dec 2026 13:08:30 GMT"
-    },
-    {
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "pubDate": "Mon, 21 Dec 2026 13:26:08 GMT"
-    },
-    {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "pubDate": "Mon, 21 Dec 2026 09:41:29 GMT"
-    },
-    {
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-      "description": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
-      "pubDate": "Mon, 21 Dec 2026 12:47:35 GMT"
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+      "description": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+      "pubDate": "Tue, 22 Dec 2026 07:35:32 GMT"
     },
     {
       "title": "SpaceX successfully catches booster after Starship rocket launch",
@@ -142,10 +142,10 @@
       "pubDate": "Sat, 19 Dec 2026 00:16:22 GMT"
     },
     {
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "pubDate": "Mon, 21 Dec 2026 23:06:49 GMT"
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "pubDate": "Tue, 22 Dec 2026 06:00:17 GMT"
     },
     {
       "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
@@ -154,22 +154,22 @@
       "pubDate": "Tue, 22 Dec 2026 00:34:03 GMT"
     },
     {
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "pubDate": "Mon, 21 Dec 2026 00:12:22 GMT"
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "pubDate": "Mon, 21 Dec 2026 18:35:49 GMT"
+    },
+    {
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "pubDate": "Tue, 22 Dec 2026 12:25:25 GMT"
     },
     {
       "title": "Why Canada is asking citizens to keep cash on hand",
       "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
       "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
       "pubDate": "Mon, 21 Dec 2026 23:02:47 GMT"
-    },
-    {
-      "title": "We're optimistic about the new Spanish government",
-      "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "description": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "pubDate": "Mon, 21 Dec 2026 00:27:51 GMT"
     }
   ]
 }
