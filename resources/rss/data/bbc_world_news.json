@@ -1,13 +1,37 @@
 {
-  "updated": "2026-12-23T00:28:20.492153+00:00",
+  "updated": "2026-12-23T07:13:20.988927+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "pubDate": "Tue, 22 Dec 2026 23:41:27 GMT"
+      "pubDate": "Wed, 23 Dec 2026 01:08:35 GMT"
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "pubDate": "Wed, 23 Dec 2026 06:15:28 GMT"
+    },
+    {
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "description": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "pubDate": "Wed, 23 Dec 2026 03:54:52 GMT"
+    },
+    {
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
+      "pubDate": "Wed, 23 Dec 2026 00:36:26 GMT"
+    },
+    {
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "description": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "pubDate": "Wed, 23 Dec 2026 01:18:57 GMT"
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
@@ -16,34 +40,34 @@
       "pubDate": "Tue, 22 Dec 2026 20:13:34 GMT"
     },
     {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "pubDate": "Tue, 22 Dec 2026 20:04:03 GMT"
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "description": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "pubDate": "Tue, 22 Dec 2026 23:17:10 GMT"
     },
     {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "pubDate": "Tue, 22 Dec 2026 21:32:03 GMT"
-    },
-    {
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "description": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "pubDate": "Tue, 22 Dec 2026 17:58:06 GMT"
-    },
-    {
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "pubDate": "Tue, 22 Dec 2026 14:38:28 GMT"
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "description": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+      "pubDate": "Wed, 23 Dec 2026 00:23:56 GMT"
     },
     {
       "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
       "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
       "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
       "pubDate": "Tue, 22 Dec 2026 12:57:35 GMT"
+    },
+    {
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "description": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+      "pubDate": "Wed, 23 Dec 2026 00:24:28 GMT"
+    },
+    {
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "description": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "pubDate": "Wed, 23 Dec 2026 03:03:02 GMT"
     },
     {
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -56,6 +80,12 @@
       "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
       "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
       "pubDate": "Tue, 22 Dec 2026 16:41:08 GMT"
+    },
+    {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "pubDate": "Tue, 22 Dec 2026 20:04:03 GMT"
     },
     {
       "title": "Houthis and Yemen government trade blame after strike kills 17",
