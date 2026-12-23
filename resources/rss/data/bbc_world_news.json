@@ -1,13 +1,31 @@
 {
-  "updated": "2026-12-22T19:18:19.933948+00:00",
+  "updated": "2026-12-23T00:28:20.492153+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "pubDate": "Tue, 22 Dec 2026 23:41:27 GMT"
+    },
+    {
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "pubDate": "Tue, 22 Dec 2026 20:13:34 GMT"
+    },
+    {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "pubDate": "Tue, 22 Dec 2026 20:04:03 GMT"
+    },
+    {
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
       "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "pubDate": "Tue, 22 Dec 2026 15:18:27 GMT"
+      "pubDate": "Tue, 22 Dec 2026 21:32:03 GMT"
     },
     {
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
@@ -16,22 +34,22 @@
       "pubDate": "Tue, 22 Dec 2026 17:58:06 GMT"
     },
     {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "pubDate": "Tue, 22 Dec 2026 12:57:35 GMT"
-    },
-    {
       "title": "China and EU criticise US move to restrict AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "pubDate": "Tue, 22 Dec 2026 14:38:28 GMT"
     },
     {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "pubDate": "Tue, 22 Dec 2026 12:57:35 GMT"
+    },
+    {
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
       "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "pubDate": "Tue, 22 Dec 2026 14:07:48 GMT"
+      "pubDate": "Tue, 22 Dec 2026 22:17:03 GMT"
     },
     {
       "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
@@ -68,12 +86,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
       "description": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
       "pubDate": "Tue, 22 Dec 2026 09:11:43 GMT"
-    },
-    {
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "pubDate": "Tue, 22 Dec 2026 18:59:35 GMT"
     },
     {
       "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
