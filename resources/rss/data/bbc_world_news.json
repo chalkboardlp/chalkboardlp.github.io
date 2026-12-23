@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-23T14:53:01.189943+00:00",
+  "updated": "2026-12-23T20:40:18.484335+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "pubDate": "Wed, 23 Dec 2026 10:54:54 GMT"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "pubDate": "Wed, 23 Dec 2026 10:59:03 GMT"
-    },
-    {
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "pubDate": "Wed, 23 Dec 2026 13:37:26 GMT"
+      "pubDate": "Wed, 23 Dec 2026 18:43:15 GMT"
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "pubDate": "Wed, 23 Dec 2026 16:02:19 GMT"
+    },
+    {
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "pubDate": "Wed, 23 Dec 2026 16:56:28 GMT"
     },
     {
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -34,10 +34,28 @@
       "pubDate": "Wed, 23 Dec 2026 08:03:46 GMT"
     },
     {
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "pubDate": "Wed, 23 Dec 2026 16:54:36 GMT"
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "pubDate": "Wed, 23 Dec 2026 15:26:37 GMT"
+    },
+    {
       "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
       "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
       "pubDate": "Wed, 23 Dec 2026 11:09:01 GMT"
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "pubDate": "Wed, 23 Dec 2026 10:54:54 GMT"
     },
     {
       "title": "Dozens killed in second deadly mudslide in Peru in a week",
@@ -94,31 +112,13 @@
       "pubDate": "Tue, 22 Dec 2026 20:04:03 GMT"
     },
     {
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "description": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "pubDate": "Tue, 22 Dec 2026 17:11:51 GMT"
-    },
-    {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "description": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "pubDate": "Tue, 22 Dec 2026 12:47:13 GMT"
-    },
-    {
       "title": "India bans foreigners from joining anti-government protests",
       "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
       "description": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
       "pubDate": "Tue, 22 Dec 2026 07:46:08 GMT"
     },
     {
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "description": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "pubDate": "Tue, 22 Dec 2026 18:05:19 GMT"
-    },
-    {
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
       "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
       "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
       "pubDate": "Wed, 23 Dec 2026 14:08:12 GMT"
@@ -134,12 +134,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
       "description": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
       "pubDate": "Tue, 22 Dec 2026 07:35:32 GMT"
-    },
-    {
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "description": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "pubDate": "Mon, 21 Dec 2026 22:13:31 GMT"
     },
     {
       "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
