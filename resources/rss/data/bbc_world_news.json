@@ -1,31 +1,49 @@
 {
-  "updated": "2026-12-23T07:13:20.988927+00:00",
+  "updated": "2026-12-23T14:53:01.189943+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "pubDate": "Wed, 23 Dec 2026 01:08:35 GMT"
+      "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "pubDate": "Wed, 23 Dec 2026 10:54:54 GMT"
     },
     {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "pubDate": "Wed, 23 Dec 2026 06:15:28 GMT"
+      "pubDate": "Wed, 23 Dec 2026 10:59:03 GMT"
     },
     {
-      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "description": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-      "pubDate": "Wed, 23 Dec 2026 03:54:52 GMT"
+      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "pubDate": "Wed, 23 Dec 2026 13:37:26 GMT"
     },
     {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
-      "pubDate": "Wed, 23 Dec 2026 00:36:26 GMT"
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "pubDate": "Wed, 23 Dec 2026 12:36:17 GMT"
+    },
+    {
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "pubDate": "Wed, 23 Dec 2026 08:03:46 GMT"
+    },
+    {
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "pubDate": "Wed, 23 Dec 2026 11:09:01 GMT"
+    },
+    {
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "pubDate": "Wed, 23 Dec 2026 10:18:51 GMT"
     },
     {
       "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
@@ -34,34 +52,22 @@
       "pubDate": "Wed, 23 Dec 2026 01:18:57 GMT"
     },
     {
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "description": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "pubDate": "Wed, 23 Dec 2026 08:04:26 GMT"
+    },
+    {
       "title": "SpaceX makes historic double catch of Starship rocket",
       "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
       "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
       "pubDate": "Tue, 22 Dec 2026 20:13:34 GMT"
     },
     {
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "description": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
-      "pubDate": "Tue, 22 Dec 2026 23:17:10 GMT"
-    },
-    {
       "title": "Somalia's national airline is back, but for how long can it stay airborne?",
       "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
       "description": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
       "pubDate": "Wed, 23 Dec 2026 00:23:56 GMT"
-    },
-    {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "pubDate": "Tue, 22 Dec 2026 12:57:35 GMT"
-    },
-    {
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-      "description": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-      "pubDate": "Wed, 23 Dec 2026 00:24:28 GMT"
     },
     {
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
@@ -112,34 +118,16 @@
       "pubDate": "Tue, 22 Dec 2026 18:05:19 GMT"
     },
     {
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "description": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-      "pubDate": "Tue, 22 Dec 2026 09:11:43 GMT"
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "pubDate": "Wed, 23 Dec 2026 14:08:12 GMT"
     },
     {
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "description": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "pubDate": "Tue, 22 Dec 2026 11:56:42 GMT"
-    },
-    {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "description": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "pubDate": "Tue, 22 Dec 2026 17:38:10 GMT"
-    },
-    {
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-      "description": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-      "pubDate": "Mon, 21 Dec 2026 17:38:19 GMT"
-    },
-    {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "pubDate": "Tue, 22 Dec 2026 02:55:57 GMT"
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "description": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "pubDate": "Tue, 22 Dec 2026 23:17:10 GMT"
     },
     {
       "title": "Inside the fight to stop Ebola spreading in DR Congo",
@@ -154,34 +142,16 @@
       "pubDate": "Mon, 21 Dec 2026 22:13:31 GMT"
     },
     {
-      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-      "link": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-      "description": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
-      "pubDate": "Mon, 21 Dec 2026 12:31:25 GMT"
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
+      "pubDate": "Wed, 23 Dec 2026 00:36:26 GMT"
     },
     {
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "description": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-      "pubDate": "Mon, 21 Dec 2026 06:24:40 GMT"
-    },
-    {
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-      "pubDate": "Sun, 20 Dec 2026 16:23:27 GMT"
-    },
-    {
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "pubDate": "Sun, 20 Dec 2026 00:16:54 GMT"
-    },
-    {
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "description": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "pubDate": "Sat, 19 Dec 2026 00:16:22 GMT"
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "description": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+      "pubDate": "Wed, 23 Dec 2026 00:24:28 GMT"
     },
     {
       "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
@@ -196,22 +166,10 @@
       "pubDate": "Tue, 22 Dec 2026 00:34:03 GMT"
     },
     {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "pubDate": "Mon, 21 Dec 2026 18:35:49 GMT"
-    },
-    {
       "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
       "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
       "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
       "pubDate": "Tue, 22 Dec 2026 12:25:25 GMT"
-    },
-    {
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
-      "pubDate": "Mon, 21 Dec 2026 23:02:47 GMT"
     }
   ]
 }
