@@ -1,13 +1,19 @@
 {
-  "updated": "2026-12-24T16:28:38.504402+00:00",
+  "updated": "2026-12-24T21:59:06.538823+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "description": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "pubDate": "Thu, 24 Dec 2026 13:27:00 GMT"
+      "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "pubDate": "Thu, 24 Dec 2026 17:14:35 GMT"
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "pubDate": "Thu, 24 Dec 2026 20:56:02 GMT"
     },
     {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -16,28 +22,46 @@
       "pubDate": "Thu, 24 Dec 2026 12:52:12 GMT"
     },
     {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "pubDate": "Thu, 24 Dec 2026 21:22:33 GMT"
+    },
+    {
       "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
       "pubDate": "Thu, 24 Dec 2026 15:31:12 GMT"
     },
     {
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "pubDate": "Thu, 24 Dec 2026 16:58:08 GMT"
+    },
+    {
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "pubDate": "Thu, 24 Dec 2026 20:54:43 GMT"
+    },
+    {
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "pubDate": "Thu, 24 Dec 2026 12:32:00 GMT"
-    },
-    {
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "pubDate": "Thu, 24 Dec 2026 11:29:05 GMT"
+      "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT"
     },
     {
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
       "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
       "description": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
       "pubDate": "Thu, 24 Dec 2026 14:22:48 GMT"
+    },
+    {
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "pubDate": "Thu, 24 Dec 2026 11:29:05 GMT"
     },
     {
       "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
@@ -76,82 +100,28 @@
       "pubDate": "Wed, 23 Dec 2026 12:36:17 GMT"
     },
     {
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "pubDate": "Wed, 23 Dec 2026 16:54:36 GMT"
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "description": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "pubDate": "Thu, 24 Dec 2026 19:53:56 GMT"
     },
     {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "pubDate": "Wed, 23 Dec 2026 16:02:19 GMT"
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "description": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "pubDate": "Thu, 24 Dec 2026 18:08:52 GMT"
     },
     {
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "pubDate": "Wed, 23 Dec 2026 08:03:46 GMT"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "pubDate": "Wed, 23 Dec 2026 15:26:37 GMT"
-    },
-    {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "pubDate": "Wed, 23 Dec 2026 16:56:28 GMT"
-    },
-    {
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "pubDate": "Wed, 23 Dec 2026 11:09:01 GMT"
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "pubDate": "Wed, 23 Dec 2026 10:54:54 GMT"
-    },
-    {
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "description": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "pubDate": "Wed, 23 Dec 2026 01:18:57 GMT"
-    },
-    {
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "description": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-      "pubDate": "Wed, 23 Dec 2026 08:04:26 GMT"
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+      "description": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "pubDate": "Thu, 24 Dec 2026 17:33:06 GMT"
     },
     {
       "title": "Why talk of US military action against Cuba is growing",
       "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
       "description": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "pubDate": "Thu, 24 Dec 2026 15:55:15 GMT"
-    },
-    {
-      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-      "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-      "description": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-      "pubDate": "Thu, 24 Dec 2026 13:22:27 GMT"
-    },
-    {
-      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-      "description": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-      "pubDate": "Thu, 24 Dec 2026 12:22:55 GMT"
-    },
-    {
-      "title": "Watch: Santa's many faces and festivities around the world",
-      "link": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
-      "description": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
-      "pubDate": "Thu, 24 Dec 2026 02:57:57 GMT"
+      "pubDate": "Thu, 24 Dec 2026 19:30:36 GMT"
     },
     {
       "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
