@@ -1,19 +1,13 @@
 {
-  "updated": "2026-12-25T17:43:29.704732+00:00",
+  "updated": "2026-12-25T22:51:45.340695+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "description": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-      "pubDate": "Fri, 25 Dec 2026 13:03:48 GMT"
-    },
-    {
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "pubDate": "Thu, 24 Dec 2026 20:56:02 GMT"
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "description": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "pubDate": "Fri, 25 Dec 2026 22:23:34 GMT"
     },
     {
       "title": "China warns of global economic chaos over US chip law",
@@ -22,10 +16,10 @@
       "pubDate": "Fri, 25 Dec 2026 14:01:20 GMT"
     },
     {
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "description": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-      "pubDate": "Fri, 25 Dec 2026 17:30:13 GMT"
+      "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "pubDate": "Fri, 25 Dec 2026 21:15:05 GMT"
     },
     {
       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -34,28 +28,22 @@
       "pubDate": "Fri, 25 Dec 2026 16:09:00 GMT"
     },
     {
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "pubDate": "Fri, 25 Dec 2026 19:26:38 GMT"
+    },
+    {
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "pubDate": "Thu, 24 Dec 2026 19:16:27 GMT"
     },
     {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "pubDate": "Fri, 25 Dec 2026 17:00:53 GMT"
-    },
-    {
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
       "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
       "pubDate": "Fri, 25 Dec 2026 00:22:28 GMT"
-    },
-    {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "pubDate": "Thu, 24 Dec 2026 16:58:08 GMT"
     },
     {
       "title": "DR Congo floods kill at least 115 in Kinshasa",
@@ -76,6 +64,12 @@
       "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT"
     },
     {
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "pubDate": "Thu, 24 Dec 2026 16:58:08 GMT"
+    },
+    {
       "title": "Australian mainland set for first white Christmas in 20 years",
       "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
       "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
@@ -92,30 +86,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
       "pubDate": "Thu, 24 Dec 2026 15:31:12 GMT"
-    },
-    {
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "description": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "pubDate": "Thu, 24 Dec 2026 12:35:23 GMT"
-    },
-    {
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "description": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-      "pubDate": "Thu, 24 Dec 2026 04:06:39 GMT"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "pubDate": "Thu, 24 Dec 2026 14:25:11 GMT"
-    },
-    {
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-      "pubDate": "Thu, 24 Dec 2026 03:20:17 GMT"
     },
     {
       "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
@@ -142,12 +112,6 @@
       "pubDate": "Thu, 24 Dec 2026 19:30:36 GMT"
     },
     {
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "description": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "pubDate": "Wed, 23 Dec 2026 19:55:03 GMT"
-    },
-    {
       "title": "Why are tensions high between the US and Cuba right now?",
       "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "description": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
@@ -160,16 +124,22 @@
       "pubDate": "Fri, 25 Dec 2026 00:09:13 GMT"
     },
     {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
-      "pubDate": "Wed, 23 Dec 2026 00:36:26 GMT"
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "description": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "pubDate": "Fri, 25 Dec 2026 00:02:53 GMT"
     },
     {
       "title": "The doctor taking on India's healthcare giants to save children",
       "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
       "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
       "pubDate": "Wed, 23 Dec 2026 22:54:43 GMT"
+    },
+    {
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "description": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "pubDate": "Wed, 23 Dec 2026 19:55:03 GMT"
     }
   ]
 }
