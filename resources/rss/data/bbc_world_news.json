@@ -1,31 +1,49 @@
 {
-  "updated": "2026-12-26T16:21:52.992754+00:00",
+  "updated": "2026-12-26T20:52:01.779699+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "pubDate": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "pubDate": "Sat, 26 Dec 2026 13:50:26 GMT"
+      "pubDate": "Sat, 26 Dec 2026 16:48:08 GMT"
     },
     {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "pubDate": "Sat, 26 Dec 2026 15:19:58 GMT"
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "pubDate": "Sat, 26 Dec 2026 19:03:59 GMT"
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "pubDate": "Sat, 26 Dec 2026 18:27:47 GMT"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "pubDate": "Sat, 26 Dec 2026 20:45:16 GMT"
     },
     {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "pubDate": "Sat, 26 Dec 2026 16:14:23 GMT"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "pubDate": "Sat, 26 Dec 2026 15:19:58 GMT"
     },
     {
       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
@@ -145,7 +163,7 @@
       "title": "Why are tensions high between the US and Cuba right now?",
       "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "description": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "pubDate": "Fri, 25 Dec 2026 14:55:53 GMT"
+      "pubDate": "Sat, 26 Dec 2026 17:10:46 GMT"
     },
     {
       "title": "The Nairobi roundabout home to 50 churches",
