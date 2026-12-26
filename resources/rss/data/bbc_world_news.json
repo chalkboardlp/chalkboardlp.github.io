@@ -1,13 +1,19 @@
 {
-  "updated": "2026-12-26T02:58:22.173761+00:00",
+  "updated": "2026-12-26T09:54:34.233209+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "pubDate": "Sat, 26 Dec 2026 02:03:46 GMT"
+      "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "pubDate": "Sat, 26 Dec 2026 09:35:19 GMT"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "pubDate": "Sat, 26 Dec 2026 08:34:20 GMT"
     },
     {
       "title": "China warns of global economic chaos over US chip law",
@@ -22,28 +28,46 @@
       "pubDate": "Fri, 25 Dec 2026 21:15:05 GMT"
     },
     {
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-      "pubDate": "Fri, 25 Dec 2026 16:09:00 GMT"
-    },
-    {
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
       "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
       "pubDate": "Fri, 25 Dec 2026 19:26:38 GMT"
     },
     {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "pubDate": "Thu, 24 Dec 2026 19:16:27 GMT"
-    },
-    {
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
       "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
       "pubDate": "Fri, 25 Dec 2026 00:22:28 GMT"
+    },
+    {
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "description": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+      "pubDate": "Fri, 25 Dec 2026 17:42:42 GMT"
+    },
+    {
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "description": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "pubDate": "Sat, 26 Dec 2026 07:05:51 GMT"
+    },
+    {
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "description": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "pubDate": "Sat, 26 Dec 2026 05:23:39 GMT"
+    },
+    {
+      "title": "Japan's defence minister admits communication failures over soldier's death",
+      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "pubDate": "Sat, 26 Dec 2026 05:10:00 GMT"
+    },
+    {
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "pubDate": "Fri, 25 Dec 2026 16:09:00 GMT"
     },
     {
       "title": "DR Congo floods kill at least 115 in Kinshasa",
@@ -64,18 +88,6 @@
       "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT"
     },
     {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "pubDate": "Thu, 24 Dec 2026 16:58:08 GMT"
-    },
-    {
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "pubDate": "Thu, 24 Dec 2026 23:45:25 GMT"
-    },
-    {
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
       "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
       "description": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
@@ -86,6 +98,12 @@
       "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
       "pubDate": "Thu, 24 Dec 2026 15:31:12 GMT"
+    },
+    {
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "pubDate": "Sat, 26 Dec 2026 03:50:18 GMT"
     },
     {
       "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
@@ -104,12 +122,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
       "description": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
       "pubDate": "Thu, 24 Dec 2026 17:33:06 GMT"
-    },
-    {
-      "title": "Why talk of US military action against Cuba is growing",
-      "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "description": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "pubDate": "Thu, 24 Dec 2026 19:30:36 GMT"
     },
     {
       "title": "Cockroaches, memes and cricket: What got India talking in 2026",
