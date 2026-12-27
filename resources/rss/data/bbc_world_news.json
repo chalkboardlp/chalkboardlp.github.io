@@ -1,13 +1,25 @@
 {
-  "updated": "2026-12-27T00:44:24.520203+00:00",
+  "updated": "2026-12-27T07:11:47.590591+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "pubDate": "Sun, 27 Dec 2026 00:38:41 GMT"
+      "pubDate": "Sun, 27 Dec 2026 06:48:17 GMT"
+    },
+    {
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "pubDate": "Sun, 27 Dec 2026 00:40:13 GMT"
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "pubDate": "Sun, 27 Dec 2026 02:07:06 GMT"
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -22,28 +34,28 @@
       "pubDate": "Sat, 26 Dec 2026 16:48:08 GMT"
     },
     {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "pubDate": "Sat, 26 Dec 2026 19:03:59 GMT"
-    },
-    {
-      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "pubDate": "Sun, 27 Dec 2026 00:40:13 GMT"
-    },
-    {
       "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "pubDate": "Sat, 26 Dec 2026 23:03:13 GMT"
     },
     {
+      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "description": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+      "pubDate": "Sun, 27 Dec 2026 05:20:03 GMT"
+    },
+    {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "pubDate": "Sat, 26 Dec 2026 16:14:23 GMT"
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "pubDate": "Sat, 26 Dec 2026 19:03:59 GMT"
     },
     {
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
@@ -58,16 +70,16 @@
       "pubDate": "Sat, 26 Dec 2026 15:19:58 GMT"
     },
     {
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "pubDate": "Sat, 26 Dec 2026 12:10:29 GMT"
-    },
-    {
       "title": "Japan's defence minister admits failures over soldier's death",
       "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "pubDate": "Sat, 26 Dec 2026 05:10:00 GMT"
+    },
+    {
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "pubDate": "Sat, 26 Dec 2026 12:10:29 GMT"
     },
     {
       "title": "Love Is Blind South Africa fuels debate over paying bride prices",
@@ -122,12 +134,6 @@
       "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
       "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
       "pubDate": "Fri, 25 Dec 2026 16:09:00 GMT"
-    },
-    {
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "pubDate": "Thu, 24 Dec 2026 23:14:26 GMT"
     },
     {
       "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
