@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-26T20:52:01.779699+00:00",
+  "updated": "2026-12-27T00:44:24.520203+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "pubDate": "Sun, 27 Dec 2026 00:38:41 GMT"
+    },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -22,22 +28,28 @@
       "pubDate": "Sat, 26 Dec 2026 19:03:59 GMT"
     },
     {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-      "pubDate": "Sat, 26 Dec 2026 18:27:47 GMT"
+      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "pubDate": "Sun, 27 Dec 2026 00:40:13 GMT"
     },
     {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "pubDate": "Sat, 26 Dec 2026 20:45:16 GMT"
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "pubDate": "Sat, 26 Dec 2026 23:03:13 GMT"
     },
     {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "pubDate": "Sat, 26 Dec 2026 16:14:23 GMT"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "pubDate": "Sat, 26 Dec 2026 20:45:16 GMT"
     },
     {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -118,16 +130,16 @@
       "pubDate": "Thu, 24 Dec 2026 23:14:26 GMT"
     },
     {
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "pubDate": "Thu, 24 Dec 2026 20:54:43 GMT"
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "link": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "pubDate": "Sat, 26 Dec 2026 23:06:43 GMT"
     },
     {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT"
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "description": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+      "pubDate": "Sat, 26 Dec 2026 20:33:37 GMT"
     },
     {
       "title": "Rescuers search for survivors after deadly Ecuador landslides",
@@ -148,10 +160,16 @@
       "pubDate": "Thu, 24 Dec 2026 22:55:49 GMT"
     },
     {
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "description": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "pubDate": "Thu, 24 Dec 2026 17:33:06 GMT"
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+      "description": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "pubDate": "Sun, 27 Dec 2026 00:03:03 GMT"
+    },
+    {
+      "title": "Korean food is having a global moment - but is struggling at home",
+      "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "description": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "pubDate": "Sat, 26 Dec 2026 23:05:52 GMT"
     },
     {
       "title": "Cockroaches, memes and cricket: What got India talking in 2026",
@@ -170,18 +188,6 @@
       "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
       "description": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
       "pubDate": "Fri, 25 Dec 2026 00:09:13 GMT"
-    },
-    {
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "description": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "pubDate": "Fri, 25 Dec 2026 00:02:53 GMT"
-    },
-    {
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-      "pubDate": "Wed, 23 Dec 2026 22:54:43 GMT"
     }
   ]
 }
