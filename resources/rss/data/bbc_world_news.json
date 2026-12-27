@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:44:33.314977+00:00",
+  "updated": "2026-12-27T23:50:38.732944+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
@@ -8,6 +8,12 @@
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "pubDate": "Sun, 27 Dec 2026 17:51:10 GMT"
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "pubDate": "Sun, 27 Dec 2026 21:08:48 GMT"
     },
     {
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -25,25 +31,25 @@
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
       "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "pubDate": "Sun, 27 Dec 2026 18:18:37 GMT"
+      "pubDate": "Sun, 27 Dec 2026 22:37:54 GMT"
     },
     {
       "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "pubDate": "Sun, 27 Dec 2026 15:37:15 GMT"
-    },
-    {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "pubDate": "Sun, 27 Dec 2026 09:13:58 GMT"
+      "pubDate": "Sun, 27 Dec 2026 21:55:31 GMT"
     },
     {
       "title": "Historic Paris BHV department store closes after 170 years",
       "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "pubDate": "Sun, 27 Dec 2026 16:09:39 GMT"
+    },
+    {
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "pubDate": "Sun, 27 Dec 2026 09:13:58 GMT"
     },
     {
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -86,12 +92,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
       "pubDate": "Sat, 26 Dec 2026 15:19:58 GMT"
-    },
-    {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "pubDate": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
       "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
