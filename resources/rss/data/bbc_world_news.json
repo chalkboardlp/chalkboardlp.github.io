@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-28T17:45:42.558397+00:00",
+  "updated": "2026-12-29T01:52:12.786350+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "pubDate": "Mon, 28 Dec 2026 10:58:53 GMT"
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "pubDate": "Tue, 29 Dec 2026 00:02:30 GMT"
     },
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -46,7 +46,7 @@
       "pubDate": "Sun, 27 Dec 2026 17:51:10 GMT"
     },
     {
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
       "pubDate": "Mon, 28 Dec 2026 07:15:27 GMT"
@@ -115,7 +115,13 @@
       "title": "Why has the US struck Cuba and what do we know so far?",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "pubDate": "Mon, 28 Dec 2026 16:36:02 GMT"
+      "pubDate": "Mon, 28 Dec 2026 20:28:25 GMT"
+    },
+    {
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "description": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "pubDate": "Tue, 29 Dec 2026 00:08:40 GMT"
     },
     {
       "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
@@ -134,12 +140,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
       "description": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
       "pubDate": "Sat, 26 Dec 2026 02:46:24 GMT"
-    },
-    {
-      "title": "The Nairobi roundabout home to 50 churches",
-      "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "description": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "pubDate": "Fri, 25 Dec 2026 00:09:13 GMT"
     }
   ]
 }
