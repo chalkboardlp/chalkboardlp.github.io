@@ -1,13 +1,19 @@
 {
-  "updated": "2026-12-29T17:59:16.140596+00:00",
+  "updated": "2026-12-29T23:34:53.045211+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "US strike on Havana in maps and images",
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "description": "Satellite images showed at least one building had been almost entirely destroyed.",
-      "pubDate": "Tue, 29 Dec 2026 13:34:52 GMT"
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "pubDate": "Tue, 29 Dec 2026 20:40:58 GMT"
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "pubDate": "Tue, 29 Dec 2026 21:34:32 GMT"
     },
     {
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -34,10 +40,10 @@
       "pubDate": "Tue, 29 Dec 2026 11:19:52 GMT"
     },
     {
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
       "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
       "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "pubDate": "Tue, 29 Dec 2026 17:09:57 GMT"
+      "pubDate": "Tue, 29 Dec 2026 22:06:58 GMT"
     },
     {
       "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
@@ -136,6 +142,12 @@
       "pubDate": "Tue, 29 Dec 2026 01:01:47 GMT"
     },
     {
+      "title": "US strike on Havana in maps and images",
+      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "description": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "pubDate": "Tue, 29 Dec 2026 13:34:52 GMT"
+    },
+    {
       "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
       "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
       "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
@@ -145,7 +157,7 @@
       "title": "Why has the US struck Cuba and what do we know so far?",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "pubDate": "Tue, 29 Dec 2026 05:18:53 GMT"
+      "pubDate": "Tue, 29 Dec 2026 19:26:38 GMT"
     },
     {
       "title": "How the rivalry between the US and Cuba began",
@@ -158,12 +170,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
       "description": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
       "pubDate": "Sun, 27 Dec 2026 00:03:03 GMT"
-    },
-    {
-      "title": "Korean food is having a global moment - but is struggling at home",
-      "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "description": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-      "pubDate": "Sat, 26 Dec 2026 23:05:52 GMT"
     }
   ]
 }
