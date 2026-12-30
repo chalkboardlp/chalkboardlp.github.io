@@ -1,19 +1,13 @@
 {
-  "updated": "2026-12-30T06:19:42.299365+00:00",
+  "updated": "2026-12-30T15:05:50.581060+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
       "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "description": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-      "pubDate": "Wed, 30 Dec 2026 05:08:30 GMT"
-    },
-    {
-      "title": "Cuba backlash puts distance between US and European allies",
-      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "pubDate": "Wed, 30 Dec 2026 01:33:11 GMT"
+      "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+      "pubDate": "Wed, 30 Dec 2026 07:34:28 GMT"
     },
     {
       "title": "Cubans tell of anxiety and fears over what could follow US strikes",
@@ -22,34 +16,70 @@
       "pubDate": "Tue, 29 Dec 2026 21:34:32 GMT"
     },
     {
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "pubDate": "Wed, 30 Dec 2026 13:14:06 GMT"
+    },
+    {
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "pubDate": "Wed, 30 Dec 2026 14:53:49 GMT"
+    },
+    {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "pubDate": "Wed, 30 Dec 2026 03:43:45 GMT"
+      "pubDate": "Wed, 30 Dec 2026 10:47:35 GMT"
     },
     {
-      "title": "Adoption rights campaigner Philomena Lee dies",
+      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+      "description": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+      "pubDate": "Wed, 30 Dec 2026 12:51:21 GMT"
+    },
+    {
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+      "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "pubDate": "Wed, 30 Dec 2026 08:25:19 GMT"
+    },
+    {
+      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "description": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "pubDate": "Wed, 30 Dec 2026 11:56:25 GMT"
+    },
+    {
+      "title": "Resident investigated after eight killed in German building collapse",
+      "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+      "description": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+      "pubDate": "Wed, 30 Dec 2026 11:30:30 GMT"
+    },
+    {
+      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+      "description": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+      "pubDate": "Wed, 30 Dec 2026 10:28:38 GMT"
+    },
+    {
+      "title": "Corsican crime figure shot dead in French Riviera",
+      "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+      "description": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+      "pubDate": "Wed, 30 Dec 2026 11:50:23 GMT"
+    },
+    {
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
       "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "pubDate": "Wed, 30 Dec 2026 05:07:00 GMT"
-    },
-    {
-      "title": "The end of the world? Why some experts are worried - and others aren't",
-      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-      "pubDate": "Wed, 30 Dec 2026 01:03:49 GMT"
-    },
-    {
-      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "pubDate": "Wed, 30 Dec 2026 02:28:36 GMT"
+      "pubDate": "Wed, 30 Dec 2026 13:03:45 GMT"
     },
     {
       "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
       "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
       "description": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-      "pubDate": "Wed, 30 Dec 2026 05:09:28 GMT"
+      "pubDate": "Wed, 30 Dec 2026 07:09:20 GMT"
     },
     {
       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
@@ -62,6 +92,12 @@
       "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
       "description": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
       "pubDate": "Wed, 30 Dec 2026 05:02:01 GMT"
+    },
+    {
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "description": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+      "pubDate": "Wed, 30 Dec 2026 12:01:59 GMT"
     },
     {
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -82,46 +118,22 @@
       "pubDate": "Tue, 29 Dec 2026 11:19:52 GMT"
     },
     {
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "description": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "pubDate": "Tue, 29 Dec 2026 13:52:30 GMT"
+      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+      "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+      "description": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+      "pubDate": "Wed, 30 Dec 2026 13:02:34 GMT"
     },
     {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "pubDate": "Mon, 28 Dec 2026 03:10:33 GMT"
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+      "description": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+      "pubDate": "Wed, 30 Dec 2026 06:10:02 GMT"
     },
     {
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "pubDate": "Tue, 29 Dec 2026 11:22:35 GMT"
-    },
-    {
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "description": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "pubDate": "Mon, 28 Dec 2026 01:13:42 GMT"
-    },
-    {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "pubDate": "Sun, 27 Dec 2026 17:51:10 GMT"
-    },
-    {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "pubDate": "Tue, 29 Dec 2026 00:02:30 GMT"
-    },
-    {
-      "title": "Japan executes man who stabbed 19 people to death in a care home",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-      "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-      "pubDate": "Mon, 28 Dec 2026 07:15:27 GMT"
+      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "pubDate": "Wed, 30 Dec 2026 01:33:11 GMT"
     },
     {
       "title": "Hawaii volcano breaks record with 59th eruption since 2024",
@@ -136,16 +148,10 @@
       "pubDate": "Tue, 29 Dec 2026 16:44:33 GMT"
     },
     {
-      "title": "How we got here: 7 moments that explain US-Cuba relations",
-      "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
-      "description": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
-      "pubDate": "Mon, 28 Dec 2026 19:52:02 GMT"
-    },
-    {
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-      "pubDate": "Tue, 29 Dec 2026 01:01:47 GMT"
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "pubDate": "Wed, 30 Dec 2026 01:03:49 GMT"
     },
     {
       "title": "'The space mission that's kept me awake at night'",
@@ -154,7 +160,13 @@
       "pubDate": "Wed, 30 Dec 2026 06:05:25 GMT"
     },
     {
-      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "title": "What reasons are US leaders giving for Cuba strikes?",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "pubDate": "Wed, 30 Dec 2026 11:43:44 GMT"
+    },
+    {
+      "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
       "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
       "description": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
       "pubDate": "Wed, 30 Dec 2026 03:31:51 GMT"
@@ -164,18 +176,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
       "description": "Satellite images showed at least one building had been almost entirely destroyed.",
       "pubDate": "Tue, 29 Dec 2026 13:34:52 GMT"
-    },
-    {
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-      "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-      "pubDate": "Tue, 29 Dec 2026 02:49:28 GMT"
-    },
-    {
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "pubDate": "Tue, 29 Dec 2026 19:26:38 GMT"
     }
   ]
 }
