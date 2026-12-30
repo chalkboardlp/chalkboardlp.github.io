@@ -1,19 +1,67 @@
 {
-  "updated": "2026-12-29T23:34:53.045211+00:00",
+  "updated": "2026-12-30T06:19:42.299365+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
       "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "pubDate": "Tue, 29 Dec 2026 20:40:58 GMT"
+      "description": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "pubDate": "Wed, 30 Dec 2026 05:08:30 GMT"
+    },
+    {
+      "title": "Cuba backlash puts distance between US and European allies",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "pubDate": "Wed, 30 Dec 2026 01:33:11 GMT"
     },
     {
       "title": "Cubans tell of anxiety and fears over what could follow US strikes",
       "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
       "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
       "pubDate": "Tue, 29 Dec 2026 21:34:32 GMT"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "pubDate": "Wed, 30 Dec 2026 03:43:45 GMT"
+    },
+    {
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "pubDate": "Wed, 30 Dec 2026 05:07:00 GMT"
+    },
+    {
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "pubDate": "Wed, 30 Dec 2026 01:03:49 GMT"
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "pubDate": "Wed, 30 Dec 2026 02:28:36 GMT"
+    },
+    {
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "description": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "pubDate": "Wed, 30 Dec 2026 05:09:28 GMT"
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "pubDate": "Wed, 30 Dec 2026 02:07:07 GMT"
+    },
+    {
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "description": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+      "pubDate": "Wed, 30 Dec 2026 05:02:01 GMT"
     },
     {
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -28,22 +76,10 @@
       "pubDate": "Tue, 29 Dec 2026 14:27:41 GMT"
     },
     {
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "pubDate": "Tue, 29 Dec 2026 17:54:00 GMT"
-    },
-    {
       "title": "Pope welcomes Chow Chow puppy Max to Vatican",
       "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
       "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
       "pubDate": "Tue, 29 Dec 2026 11:19:52 GMT"
-    },
-    {
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "pubDate": "Tue, 29 Dec 2026 22:06:58 GMT"
     },
     {
       "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
@@ -88,36 +124,6 @@
       "pubDate": "Mon, 28 Dec 2026 07:15:27 GMT"
     },
     {
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "pubDate": "Sun, 27 Dec 2026 13:34:38 GMT"
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "pubDate": "Sun, 27 Dec 2026 22:37:54 GMT"
-    },
-    {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "pubDate": "Sun, 27 Dec 2026 08:33:11 GMT"
-    },
-    {
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "description": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-      "pubDate": "Mon, 28 Dec 2026 19:00:14 GMT"
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "pubDate": "Sun, 27 Dec 2026 16:09:39 GMT"
-    },
-    {
       "title": "Hawaii volcano breaks record with 59th eruption since 2024",
       "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
       "description": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
@@ -142,6 +148,18 @@
       "pubDate": "Tue, 29 Dec 2026 01:01:47 GMT"
     },
     {
+      "title": "'The space mission that's kept me awake at night'",
+      "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "description": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "pubDate": "Wed, 30 Dec 2026 06:05:25 GMT"
+    },
+    {
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "description": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "pubDate": "Wed, 30 Dec 2026 03:31:51 GMT"
+    },
+    {
       "title": "US strike on Havana in maps and images",
       "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
       "description": "Satellite images showed at least one building had been almost entirely destroyed.",
@@ -158,18 +176,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "pubDate": "Tue, 29 Dec 2026 19:26:38 GMT"
-    },
-    {
-      "title": "How the rivalry between the US and Cuba began",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-      "description": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-      "pubDate": "Tue, 29 Dec 2026 15:02:48 GMT"
-    },
-    {
-      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-      "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "description": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-      "pubDate": "Sun, 27 Dec 2026 00:03:03 GMT"
     }
   ]
 }
