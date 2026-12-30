@@ -1,55 +1,67 @@
 {
-  "updated": "2026-12-30T15:05:50.581060+00:00",
+  "updated": "2026-12-30T21:20:54.885395+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-      "pubDate": "Wed, 30 Dec 2026 07:34:28 GMT"
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "pubDate": "Wed, 30 Dec 2026 16:12:12 GMT"
     },
     {
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "pubDate": "Tue, 29 Dec 2026 21:34:32 GMT"
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "pubDate": "Wed, 30 Dec 2026 18:49:24 GMT"
     },
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "pubDate": "Wed, 30 Dec 2026 13:14:06 GMT"
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "pubDate": "Wed, 30 Dec 2026 21:03:27 GMT"
     },
     {
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "pubDate": "Wed, 30 Dec 2026 14:53:49 GMT"
+      "pubDate": "Wed, 30 Dec 2026 16:27:31 GMT"
     },
     {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "pubDate": "Wed, 30 Dec 2026 10:47:35 GMT"
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "pubDate": "Wed, 30 Dec 2026 18:02:06 GMT"
     },
     {
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "description": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "pubDate": "Wed, 30 Dec 2026 12:51:21 GMT"
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "description": "The latest attacks have drawn condemnation from countries around the world.",
+      "pubDate": "Wed, 30 Dec 2026 15:35:16 GMT"
+    },
+    {
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "pubDate": "Wed, 30 Dec 2026 19:17:46 GMT"
+    },
+    {
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "description": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "pubDate": "Wed, 30 Dec 2026 18:09:22 GMT"
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "pubDate": "Wed, 30 Dec 2026 15:32:19 GMT"
     },
     {
       "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
       "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
       "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
       "pubDate": "Wed, 30 Dec 2026 08:25:19 GMT"
-    },
-    {
-      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "description": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "pubDate": "Wed, 30 Dec 2026 11:56:25 GMT"
     },
     {
       "title": "Resident investigated after eight killed in German building collapse",
@@ -70,10 +82,28 @@
       "pubDate": "Wed, 30 Dec 2026 11:50:23 GMT"
     },
     {
+      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+      "description": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+      "pubDate": "Wed, 30 Dec 2026 12:51:21 GMT"
+    },
+    {
       "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
       "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "pubDate": "Wed, 30 Dec 2026 13:03:45 GMT"
+      "pubDate": "Wed, 30 Dec 2026 17:50:01 GMT"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "pubDate": "Wed, 30 Dec 2026 10:47:35 GMT"
+    },
+    {
+      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "description": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "pubDate": "Wed, 30 Dec 2026 11:56:25 GMT"
     },
     {
       "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
@@ -82,40 +112,10 @@
       "pubDate": "Wed, 30 Dec 2026 07:09:20 GMT"
     },
     {
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "pubDate": "Wed, 30 Dec 2026 02:07:07 GMT"
-    },
-    {
-      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
-      "description": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
-      "pubDate": "Wed, 30 Dec 2026 05:02:01 GMT"
-    },
-    {
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "description": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-      "pubDate": "Wed, 30 Dec 2026 12:01:59 GMT"
-    },
-    {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "description": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-      "pubDate": "Tue, 29 Dec 2026 01:41:10 GMT"
-    },
-    {
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "description": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "pubDate": "Tue, 29 Dec 2026 14:27:41 GMT"
-    },
-    {
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "pubDate": "Tue, 29 Dec 2026 11:19:52 GMT"
+      "title": "Ukrainians hope for respite ahead of new year ceasefire",
+      "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+      "description": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+      "pubDate": "Wed, 30 Dec 2026 18:33:47 GMT"
     },
     {
       "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
@@ -130,10 +130,10 @@
       "pubDate": "Wed, 30 Dec 2026 06:10:02 GMT"
     },
     {
-      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
-      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "pubDate": "Wed, 30 Dec 2026 01:33:11 GMT"
+      "title": "Car leaves path of destruction in Colorado craft store crash",
+      "link": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+      "description": "Local police released footage showing the vehicle inside the damaged store.",
+      "pubDate": "Wed, 30 Dec 2026 17:22:24 GMT"
     },
     {
       "title": "Hawaii volcano breaks record with 59th eruption since 2024",
