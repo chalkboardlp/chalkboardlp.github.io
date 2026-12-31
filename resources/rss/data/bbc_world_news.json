@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-31T10:50:25.987447+00:00",
+  "updated": "2026-12-31T18:43:21.441971+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "description": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
-      "pubDate": "Thu, 31 Dec 2026 10:33:42 GMT"
+      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "pubDate": "Thu, 31 Dec 2026 17:53:40 GMT"
     },
     {
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "pubDate": "Thu, 31 Dec 2026 12:33:17 GMT"
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "description": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "pubDate": "Thu, 31 Dec 2026 06:49:42 GMT"
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "pubDate": "Thu, 31 Dec 2026 07:20:23 GMT"
+      "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "pubDate": "Thu, 31 Dec 2026 14:55:56 GMT"
     },
     {
       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
@@ -28,9 +28,33 @@
       "pubDate": "Thu, 31 Dec 2026 08:35:33 GMT"
     },
     {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "pubDate": "Thu, 31 Dec 2026 07:20:23 GMT"
+    },
+    {
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "description": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "pubDate": "Thu, 31 Dec 2026 17:09:13 GMT"
+    },
+    {
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "description": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "pubDate": "Thu, 31 Dec 2026 11:08:35 GMT"
+    },
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "pubDate": "Thu, 31 Dec 2026 10:52:37 GMT"
+    },
+    {
       "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
       "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "description": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+      "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
       "pubDate": "Thu, 31 Dec 2026 10:11:44 GMT"
     },
     {
@@ -38,12 +62,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT"
-    },
-    {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "pubDate": "Thu, 31 Dec 2026 10:21:51 GMT"
     },
     {
       "title": "Former Liberia vice-president ordered back to prison over drug charges",
@@ -84,8 +102,8 @@
     {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "description": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "pubDate": "Thu, 31 Dec 2026 02:19:56 GMT"
+      "description": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "pubDate": "Thu, 31 Dec 2026 14:48:18 GMT"
     },
     {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -160,6 +178,12 @@
       "pubDate": "Wed, 30 Dec 2026 17:22:24 GMT"
     },
     {
+      "title": "Why has the US banned Chinese cars?",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "description": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "pubDate": "Thu, 31 Dec 2026 15:16:36 GMT"
+    },
+    {
       "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
       "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
       "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
@@ -176,12 +200,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
       "description": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
       "pubDate": "Wed, 30 Dec 2026 23:17:53 GMT"
-    },
-    {
-      "title": "The end of the world? Why some experts are worried - and others aren't",
-      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-      "pubDate": "Wed, 30 Dec 2026 01:03:49 GMT"
     },
     {
       "title": "What reasons are US leaders giving for Cuba strikes?",
