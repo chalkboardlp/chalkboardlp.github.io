@@ -1,31 +1,61 @@
 {
-  "updated": "2026-12-31T02:39:59.313323+00:00",
+  "updated": "2026-12-31T10:50:25.987447+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "description": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
+      "pubDate": "Thu, 31 Dec 2026 10:33:42 GMT"
+    },
+    {
+      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "pubDate": "Wed, 30 Dec 2026 21:03:27 GMT"
+      "description": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "pubDate": "Thu, 31 Dec 2026 06:49:42 GMT"
     },
     {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "pubDate": "Wed, 30 Dec 2026 16:12:12 GMT"
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "pubDate": "Thu, 31 Dec 2026 07:20:23 GMT"
     },
     {
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "pubDate": "Wed, 30 Dec 2026 18:49:24 GMT"
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "pubDate": "Thu, 31 Dec 2026 08:35:33 GMT"
     },
     {
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "description": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+      "pubDate": "Thu, 31 Dec 2026 10:11:44 GMT"
+    },
+    {
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT"
+    },
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "pubDate": "Thu, 31 Dec 2026 10:21:51 GMT"
+    },
+    {
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "description": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "pubDate": "Thu, 31 Dec 2026 06:48:52 GMT"
+    },
+    {
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "description": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "pubDate": "Thu, 31 Dec 2026 10:26:02 GMT"
     },
     {
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -40,16 +70,16 @@
       "pubDate": "Wed, 30 Dec 2026 18:02:06 GMT"
     },
     {
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "pubDate": "Wed, 30 Dec 2026 19:17:46 GMT"
-    },
-    {
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
       "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
       "description": "The latest attacks have drawn condemnation from countries around the world.",
       "pubDate": "Thu, 31 Dec 2026 01:16:09 GMT"
+    },
+    {
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "pubDate": "Wed, 30 Dec 2026 16:12:12 GMT"
     },
     {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
@@ -106,12 +136,6 @@
       "pubDate": "Wed, 30 Dec 2026 10:47:35 GMT"
     },
     {
-      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "description": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "pubDate": "Wed, 30 Dec 2026 11:56:25 GMT"
-    },
-    {
       "title": "Watch: On the ground in Cuba after US strikes",
       "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
       "description": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
@@ -136,6 +160,18 @@
       "pubDate": "Wed, 30 Dec 2026 17:22:24 GMT"
     },
     {
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "pubDate": "Wed, 30 Dec 2026 19:17:46 GMT"
+    },
+    {
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "pubDate": "Wed, 30 Dec 2026 18:49:24 GMT"
+    },
+    {
       "title": "The 'quiet' Indian films that made a mark in 2026",
       "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
       "description": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
@@ -148,22 +184,10 @@
       "pubDate": "Wed, 30 Dec 2026 01:03:49 GMT"
     },
     {
-      "title": "'The space mission that's kept me awake at night'",
-      "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "description": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "pubDate": "Wed, 30 Dec 2026 06:05:25 GMT"
-    },
-    {
       "title": "What reasons are US leaders giving for Cuba strikes?",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "pubDate": "Wed, 30 Dec 2026 11:43:44 GMT"
-    },
-    {
-      "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-      "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
-      "description": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
-      "pubDate": "Wed, 30 Dec 2026 03:31:51 GMT"
     }
   ]
 }
