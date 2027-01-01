@@ -1,8 +1,26 @@
 {
-  "updated": "2026-12-31T18:43:21.441971+00:00",
+  "updated": "2027-01-01T00:31:29.474303+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "pubDate": "Thu, 31 Dec 2026 23:49:15 GMT"
+    },
+    {
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "pubDate": "Thu, 31 Dec 2026 21:09:02 GMT"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "pubDate": "Thu, 31 Dec 2026 21:46:27 GMT"
+    },
     {
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
@@ -16,28 +34,22 @@
       "pubDate": "Thu, 31 Dec 2026 12:33:17 GMT"
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "pubDate": "Thu, 31 Dec 2026 14:55:56 GMT"
-    },
-    {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "pubDate": "Thu, 31 Dec 2026 08:35:33 GMT"
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "pubDate": "Thu, 31 Dec 2026 07:20:23 GMT"
+      "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "pubDate": "Thu, 31 Dec 2026 20:15:31 GMT"
     },
     {
       "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
       "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
       "description": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
       "pubDate": "Thu, 31 Dec 2026 17:09:13 GMT"
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "pubDate": "Thu, 31 Dec 2026 07:20:23 GMT"
     },
     {
       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
@@ -102,8 +114,8 @@
     {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "description": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-      "pubDate": "Thu, 31 Dec 2026 14:48:18 GMT"
+      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "pubDate": "Thu, 31 Dec 2026 18:59:27 GMT"
     },
     {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -148,10 +160,16 @@
       "pubDate": "Wed, 30 Dec 2026 17:50:01 GMT"
     },
     {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "pubDate": "Wed, 30 Dec 2026 10:47:35 GMT"
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "description": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "pubDate": "Thu, 31 Dec 2026 22:01:34 GMT"
+    },
+    {
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "description": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+      "pubDate": "Thu, 31 Dec 2026 17:51:20 GMT"
     },
     {
       "title": "Watch: On the ground in Cuba after US strikes",
@@ -178,6 +196,12 @@
       "pubDate": "Wed, 30 Dec 2026 17:22:24 GMT"
     },
     {
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "pubDate": "Thu, 31 Dec 2026 21:12:28 GMT"
+    },
+    {
       "title": "Why has the US banned Chinese cars?",
       "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
       "description": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
@@ -194,12 +218,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
       "pubDate": "Wed, 30 Dec 2026 18:49:24 GMT"
-    },
-    {
-      "title": "The 'quiet' Indian films that made a mark in 2026",
-      "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-      "description": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-      "pubDate": "Wed, 30 Dec 2026 23:17:53 GMT"
     },
     {
       "title": "What reasons are US leaders giving for Cuba strikes?",
