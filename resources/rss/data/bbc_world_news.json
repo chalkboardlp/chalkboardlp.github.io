@@ -1,13 +1,19 @@
 {
-  "updated": "2027-01-01T00:31:29.474303+00:00",
+  "updated": "2027-01-01T08:15:02.216414+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "description": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "pubDate": "Fri, 01 Jan 2027 07:50:49 GMT"
+    },
+    {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "pubDate": "Thu, 31 Dec 2026 23:49:15 GMT"
+      "pubDate": "Fri, 01 Jan 2027 04:10:27 GMT"
     },
     {
       "title": "'The toughest year for Cubans' - BBC reports from Havana",
@@ -19,25 +25,31 @@
       "title": "Trump says US working to get stranded Americans out of Cuba",
       "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
       "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "pubDate": "Thu, 31 Dec 2026 21:46:27 GMT"
+      "pubDate": "Fri, 01 Jan 2027 07:43:07 GMT"
     },
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "pubDate": "Thu, 31 Dec 2026 17:53:40 GMT"
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "pubDate": "Fri, 01 Jan 2027 02:52:11 GMT"
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "pubDate": "Thu, 31 Dec 2026 12:33:17 GMT"
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "pubDate": "Fri, 01 Jan 2027 01:08:55 GMT"
     },
     {
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "pubDate": "Thu, 31 Dec 2026 20:15:31 GMT"
+    },
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "pubDate": "Thu, 31 Dec 2026 12:33:17 GMT"
     },
     {
       "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
@@ -115,7 +127,7 @@
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "pubDate": "Thu, 31 Dec 2026 18:59:27 GMT"
+      "pubDate": "Fri, 01 Jan 2027 02:43:08 GMT"
     },
     {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -148,21 +160,9 @@
       "pubDate": "Wed, 30 Dec 2026 11:50:23 GMT"
     },
     {
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "description": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "pubDate": "Wed, 30 Dec 2026 12:51:21 GMT"
-    },
-    {
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "pubDate": "Wed, 30 Dec 2026 17:50:01 GMT"
-    },
-    {
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
       "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-      "description": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "description": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
       "pubDate": "Thu, 31 Dec 2026 22:01:34 GMT"
     },
     {
@@ -196,6 +196,12 @@
       "pubDate": "Wed, 30 Dec 2026 17:22:24 GMT"
     },
     {
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "description": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "pubDate": "Fri, 01 Jan 2027 00:38:44 GMT"
+    },
+    {
       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
       "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
       "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
@@ -218,12 +224,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
       "pubDate": "Wed, 30 Dec 2026 18:49:24 GMT"
-    },
-    {
-      "title": "What reasons are US leaders giving for Cuba strikes?",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "pubDate": "Wed, 30 Dec 2026 11:43:44 GMT"
     }
   ]
 }
