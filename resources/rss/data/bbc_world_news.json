@@ -1,19 +1,25 @@
 {
-  "updated": "2027-01-02T03:28:53.964205+00:00",
+  "updated": "2027-01-02T11:27:54.687760+00:00",
   "source": "BBC World News",
   "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "articles": [
     {
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "pubDate": "Fri, 01 Jan 2027 17:37:50 GMT"
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "pubDate": "Sat, 02 Jan 2027 11:13:58 GMT"
     },
     {
-      "title": "Inside Havana shipyard targeted by US strikes",
-      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-      "pubDate": "Fri, 01 Jan 2027 17:12:38 GMT"
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "pubDate": "Sat, 02 Jan 2027 03:28:53 GMT"
+    },
+    {
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "description": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "pubDate": "Sat, 02 Jan 2027 06:53:12 GMT"
     },
     {
       "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -28,28 +34,10 @@
       "pubDate": "Fri, 01 Jan 2027 22:20:53 GMT"
     },
     {
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "description": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "pubDate": "Fri, 01 Jan 2027 15:21:46 GMT"
-    },
-    {
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-      "pubDate": "Fri, 01 Jan 2027 23:42:46 GMT"
-    },
-    {
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "description": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "pubDate": "Fri, 01 Jan 2027 11:47:07 GMT"
-    },
-    {
-      "title": "Truck explosion in New York City injures eight people",
-      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "description": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-      "pubDate": "Fri, 01 Jan 2027 20:38:39 GMT"
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "description": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "pubDate": "Sat, 02 Jan 2027 02:33:52 GMT"
     },
     {
       "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
@@ -58,22 +46,40 @@
       "pubDate": "Fri, 01 Jan 2027 19:52:32 GMT"
     },
     {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "pubDate": "Fri, 01 Jan 2027 04:10:27 GMT"
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "description": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "pubDate": "Sat, 02 Jan 2027 06:01:22 GMT"
     },
     {
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "pubDate": "Fri, 01 Jan 2027 01:08:55 GMT"
+      "title": "Truck explosion in New York City injures eight people",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "description": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "pubDate": "Fri, 01 Jan 2027 20:38:39 GMT"
     },
     {
       "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "description": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "pubDate": "Fri, 01 Jan 2027 21:48:47 GMT"
+    },
+    {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "pubDate": "Fri, 01 Jan 2027 17:37:50 GMT"
+    },
+    {
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "description": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "pubDate": "Fri, 01 Jan 2027 15:21:46 GMT"
+    },
+    {
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "pubDate": "Fri, 01 Jan 2027 01:08:55 GMT"
     },
     {
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -154,16 +160,16 @@
       "pubDate": "Thu, 31 Dec 2026 01:16:09 GMT"
     },
     {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "pubDate": "Wed, 30 Dec 2026 16:12:12 GMT"
+      "title": "Why have the US and Israel launched fresh strikes on Iran?",
+      "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "description": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "pubDate": "Sat, 02 Jan 2027 11:15:04 GMT"
     },
     {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "pubDate": "Fri, 01 Jan 2027 02:43:08 GMT"
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "pubDate": "Fri, 01 Jan 2027 17:12:38 GMT"
     },
     {
       "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
@@ -220,34 +226,34 @@
       "pubDate": "Wed, 30 Dec 2026 17:22:24 GMT"
     },
     {
-      "title": "South Africans turn to drones to help tackle sky-high crime rate",
-      "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-      "description": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
-      "pubDate": "Fri, 01 Jan 2027 00:38:44 GMT"
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "description": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "pubDate": "Sat, 02 Jan 2027 01:47:25 GMT"
     },
     {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "pubDate": "Thu, 31 Dec 2026 21:12:28 GMT"
+      "title": "How Pepsi lost its fizz in the soda wars",
+      "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+      "description": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+      "pubDate": "Sat, 02 Jan 2027 01:07:52 GMT"
+    },
+    {
+      "title": "Smokejumping and other unusual career paths to new US Congress",
+      "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+      "description": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+      "pubDate": "Sat, 02 Jan 2027 08:45:58 GMT"
+    },
+    {
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "description": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+      "pubDate": "Fri, 01 Jan 2027 22:23:24 GMT"
     },
     {
       "title": "Why has the US banned Chinese cars?",
       "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
       "description": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
       "pubDate": "Thu, 31 Dec 2026 15:16:36 GMT"
-    },
-    {
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "pubDate": "Wed, 30 Dec 2026 19:17:46 GMT"
-    },
-    {
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "pubDate": "Wed, 30 Dec 2026 18:49:24 GMT"
     }
   ]
 }
